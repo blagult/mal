@@ -1083,7 +1083,7 @@
    "league": "Premier League"
   },
   "5795593": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-30T19:30:00.000Z",
    "url": "/matches/nottingham-forest-vs-newcastle-united/3gocct#5795593",
    "home": "Newcastle",
@@ -1099,7 +1099,7 @@
    "league": "Saudi Pro League"
   },
   "5795589": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-30T19:30:00.000Z",
    "url": "/matches/arsenal-vs-fulham/37l643#5795589",
    "home": "Fulham",
@@ -1131,7 +1131,7 @@
    "league": "Premiership"
   },
   "5795592": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-30T19:30:00.000Z",
    "url": "/matches/sunderland-vs-manchester-united/2wgr5i#5795592",
    "home": "Man United",
