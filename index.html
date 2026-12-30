@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Svenska Målskyttar</title>
+<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#06142a;--card:rgba(255,255,255,.045);--line:rgba(255,255,255,.1);--ink:#f2f6fc;--soft:#9db0ca;--yellow:#fecc02;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+[hidden]{display:none!important}
+header{padding-top:env(safe-area-inset-top);border-bottom:3px solid var(--yellow);background:#06172d}
+#home{display:block;max-width:1000px;margin:0 auto}
+#home img{display:block;width:100%;height:auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (min-width:700px){#home img{max-height:300px;object-fit:cover}}
+@media (min-width:1000px){#home img{-webkit-mask-image:linear-gradient(90deg,#000 90%,transparent);mask-image:linear-gradient(90deg,#000 90%,transparent)}}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.4 "Josefin Sans",system-ui,sans-serif;min-height:100vh}
+button,input{font:inherit;color:inherit}
+.wrap{position:relative;max-width:640px;margin:0 auto}
+main{padding:16px 16px 48px}
+.bar{display:flex;gap:10px;align-items:center}
+.tabs{flex:1;display:flex;padding:4px;border:1px solid var(--line);border-radius:99px;background:var(--card)}
+.tabs button{flex:1;padding:10px 8px;border:0;border-radius:99px;background:none;font-weight:600;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--yellow);color:#06142a}
+.icon{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--card);display:grid;place-items:center;cursor:pointer}
+svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+#box{position:relative;margin-top:12px}
+#box[hidden]{display:none}
+#q{width:100%;padding:13px 18px;border-radius:14px;border:1px solid var(--line);background:#0b2040;outline:0}
+#q:focus{border-color:var(--yellow)}
+#sug{position:absolute;left:0;right:0;z-index:5;list-style:none;padding:6px;margin-top:6px;border:1px solid var(--line);border-radius:14px;background:#0b2040}
+#sug:empty{display:none}
+#sug button{width:100%;text-align:left;background:none;border:0;padding:10px;border-radius:10px;cursor:pointer}
+#sug button:hover,#sug button:focus{background:rgba(255,255,255,.08)}
+small{display:block;color:var(--soft);font-size:14px}
+.sub{display:flex;gap:8px;margin-top:14px}
+.sub button{padding:7px 16px;border:1px solid var(--line);border-radius:99px;background:none;cursor:pointer;font-weight:600}
+.sub button[aria-pressed=true]{background:var(--yellow);border-color:var(--yellow);color:#06142a}
+.chip{display:inline-flex;gap:8px;align-items:center;margin-top:16px;padding:8px 8px 8px 16px;border-radius:99px;background:var(--yellow);color:#06142a;font-weight:700;border:0}
+.chip span{width:24px;height:24px;border-radius:50%;background:rgba(0,0,0,.15);display:grid;place-items:center;line-height:1}
+h2{display:flex;gap:10px;align-items:center;margin:26px 0 12px;font:600 13px "Josefin Sans",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--soft)}
+h2::after{content:"";flex:1;height:1px;background:var(--line)}
+h2 svg{width:16px;height:16px}
+ul.list{list-style:none;padding:0;display:grid;gap:12px}
+.card{position:relative;border:1px solid var(--line);border-radius:18px;background:var(--card);overflow:hidden}
+.top{display:block;width:100%;text-align:left;background:none;border:0;padding:16px;cursor:pointer}
+h3{font:700 23px/1.15 "Josefin Sans",sans-serif;padding-right:44px}
+.club{margin-top:2px}
+.share{position:absolute;top:14px;right:14px;width:36px;height:36px;display:grid;place-items:center;border-radius:50%;border:1px solid var(--line);color:var(--ink);background:rgba(255,255,255,.05)}
+.share svg{width:16px;height:16px;fill:currentColor;stroke:none}
+.fm{display:inline-flex;gap:8px;align-items:center;margin-top:14px;padding:9px 16px;border-radius:99px;border:1px solid var(--line);background:rgba(255,255,255,.05);color:var(--ink);text-decoration:none;font-weight:600}
+.fm svg{width:15px;height:15px}
+.pills{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 8px}
+.pill{padding:4px 12px;border-radius:10px;font-weight:600;font-size:15px;background:rgba(255,255,255,.07)}
+.pill.g{background:rgba(254,204,2,.14);border:1px solid rgba(254,204,2,.5);color:var(--yellow)}
+.stats{padding:0 16px 16px;border-top:1px solid var(--line)}
+.stats small{margin:12px 0 10px}
+dl{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+dl div{padding:10px 6px;text-align:center;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.03)}
+dt{color:var(--soft);font-size:14px}
+dd{font:700 28px "Josefin Sans",sans-serif}
+.more{display:block;margin:22px auto 0;padding:12px 26px;border-radius:99px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-weight:600}
+p.msg{margin-top:20px;color:var(--soft)}
+</style>
+</head>
+<body>
+<header>
+  <a id="home" href="./" aria-label="Svenska Målskyttar, till startsidan">
+    <h1 class="sr">Svenska Målskyttar</h1>
+    <img src="banner.jpg" width="1200" height="386" alt="Svenska Målskyttar. Svenska fotbollsspelares mål utomlands">
+  </a>
+</header>
+<main class="wrap">
+  <div class="bar">
+    <div class="tabs">
+      <button id="latest" aria-pressed="true">Senaste målen</button>
+      <button id="table" aria-pressed="false">Skytteligan</button>
+    </div>
+    <button class="icon" id="sb" aria-label="Sök spelare"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
+  </div>
+  <div id="box" hidden>
+    <input id="q" type="search" placeholder="Sök spelare" autocomplete="off" aria-label="Sök spelare" aria-controls="sug">
+    <ul id="sug"></ul>
+  </div>
+  <div class="sub" id="sub" hidden>
+    <button id="g" aria-pressed="true">Mål</button>
+    <button id="x" aria-pressed="false">xG</button>
+  </div>
+  <div id="out" aria-live="polite"><p class="msg">Hämtar mål…</p></div>
+</main>
+<script>
+let goals = null, state = {players: {}, stats: {}}, roster = [];
+let view = "latest", metric = "g", open = null, sel = null, days = 14;
+const $ = id => document.getElementById(id);
+const out = $("out");
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const norm = s => String(s).normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+const day = d => new Date(d).toLocaleDateString("sv-SE", {weekday:"long", day:"numeric", month:"long", timeZone:"Europe/Stockholm"});
+const num = v => v == null || v === "" || isNaN(v) ? "–" : Number(v).toFixed(2).replace(".", ",");
+const list = a => a.length > 1 ? a.slice(0, -1).join(", ") + " och " + a.at(-1) : a[0];
+const minute = g => g.minute ? g.minute + (g.added ? "+" + g.added : "") + "’" : "?";
+const cal = `<svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>`;
+
+const FM = id => `<a class="fm" href="https://www.fotmob.com/players/${esc(id)}" target="_blank" rel="noopener">FotMob <svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></a>`;
+const XICON = `<svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>`;
+
+function season(id) {
+  const s = state.stats[id];
+  if (!s) return `<div class="stats"><small>Ingen säsongsstatistik ännu.</small>${FM(id)}</div>`;
+  return `<div class="stats"><small>${esc([s.league, s.season].filter(Boolean).join(" "))} (endast ligan)</small>
+    <dl><div><dt>Matcher</dt><dd>${esc(s.matches ?? "–")}</dd></div><div><dt>Mål</dt><dd>${esc(s.goals ?? "–")}</dd></div><div><dt>xG</dt><dd>${num(s.xg)}</dd></div></dl>${FM(id)}</div>`;
+}
+
+function card(key, id, name, club, pills, lines, share = "") {
+  const isOpen = open === key;
+  return `<li class="card"><button class="top" data-key="${esc(key)}" aria-expanded="${isOpen}"><h3>${esc(name)}</h3><small class="club">${esc(club || "")}</small><div class="pills">${pills}</div>${lines}</button>${share}${isOpen ? season(id) : ""}</li>`;
+}
+
+function feed(rows) {
+  const matches = {};
+  for (const g of rows) (matches[g.matchId + "-" + g.playerId] ??= []).push(g);
+  const sorted = Object.entries(matches).sort((a, b) => b[1][0].date.localeCompare(a[1][0].date));
+  let html = "", last = "";
+  for (const [key, gs] of sorted) {
+    gs.sort((a, b) => (a.minute || 0) - (b.minute || 0) || (a.added || 0) - (b.added || 0));
+    const g = gs[0], d = day(g.date);
+    const when = list(gs.map(minute));
+    const league = g.league + (g.country ? " (" + g.country + ")" : "");
+    const text = `⚽ ${g.player} gjorde ${gs.length} mål (${when}) i ${g.home} – ${g.away} ${g.score}. ${league}`;
+    const url = "https://twitter.com/intent/tweet?text=" + encodeURIComponent(text) + "&url=" + encodeURIComponent(location.origin + location.pathname);
+    const share = `<a class="share" href="${esc(url)}" target="_blank" rel="noopener" aria-label="Dela målet på X">${XICON}</a>`;
+    if (d !== last) { html += `${last ? "</ul>" : ""}<h2>${cal}${esc(d)}</h2><ul class="list">`; last = d; }
+    html += card(key, g.playerId, g.player, g.team || state.players[g.playerId]?.team,
+      `<span class="pill g">${gs.length} mål (${esc(when)})</span><span class="pill g">xG ${num(g.xg)}</span>`,
+      `<div>${esc(g.home)} – ${esc(g.away)} ${esc(g.score)}</div><small>${esc(league)}</small>`, share);
+  }
+  return html + (last ? "</ul>" : "");
+}
+
+function latest() {
+  const cutoff = Date.now() - days * 864e5;
+  const html = feed(goals.filter(g => new Date(g.date).getTime() >= cutoff));
+  return (html || `<p class="msg">Inga mål de senaste ${days} dagarna.</p>`) + `<button class="more" id="older">Visa äldre mål</button>`;
+}
+
+function playerView() {
+  const p = roster.find(p => p.id === sel);
+  const rows = goals.filter(g => g.playerId === sel);
+  return `<button class="chip" id="clear">${esc(p?.name)} <span aria-label="Rensa">×</span></button>
+    <ul class="list" style="margin-top:14px"><li class="card"><div class="top"><h3>${esc(p?.name)}</h3><small class="club">${esc(state.players[sel]?.team || "")}</small></div>${season(sel)}</li></ul>`
+    + (rows.length ? feed(rows) : `<p class="msg">Inga mål insamlade ännu.</p>`);
+}
+
+function table() {
+  const field = metric === "g" ? "total" : "xg";
+  const top = roster.map(p => ({...p, v: Number(state.stats[p.id]?.[field] ?? NaN)}))
+    .filter(p => p.v > 0)
+    .sort((a, b) => b.v - a.v || a.name.localeCompare(b.name, "sv"));
+  const note = metric === "g" ? "Mål i klubblaget, säsongen 26/27" : "xG i ligan, säsongen 26/27";
+  if (!top.length) return `<p class="msg">Ingen statistik ännu. Kör workflowet med daglig.</p>`;
+  let rank = 0;
+  return `<h2>${esc(note)}</h2><ul class="list">` + top.map((p, i) => {
+    if (!i || p.v !== top[i - 1].v) rank = i + 1;
+    const value = metric === "g" ? p.v + " mål" : "xG " + num(p.v);
+    return card(p.id, p.id, rank + ". " + p.name, state.players[p.id]?.team, `<span class="pill g">${value}</span>`, "");
+  }).join("") + "</ul>";
+}
+
+function render() {
+  $("sub").hidden = view !== "table" || !!sel;
+  if (!goals) return;
+  out.innerHTML = sel ? playerView() : view === "latest" ? latest() : table();
+}
+
+async function json(file) {
+  const r = await fetch(file + "?t=" + Date.now());
+  if (!r.ok) throw new Error(r.status);
+  return r.json();
+}
+
+async function load() {
+  try {
+    goals = await json("goals.json");
+    state = await json("state.json").catch(() => state);
+    state.stats ??= {};
+    roster = await json("players.json").catch(() => roster);
+    render();
+  } catch (e) {
+    if (!goals) out.innerHTML = `<p class="msg">Kunde inte läsa goals.json.</p>`;
+  }
+}
+
+function suggest() {
+  const q = norm($("q").value.trim());
+  const hits = q ? roster.filter(p => norm(p.name).split(" ").some(w => w.startsWith(q)) || norm(p.name).startsWith(q)).slice(0, 8) : [];
+  $("sug").innerHTML = hits.map(p => `<li><button data-id="${esc(p.id)}">${esc(p.name)}<small>${esc(state.players[p.id]?.team || "")}</small></button></li>`).join("");
+}
+
+$("q").oninput = suggest;
+$("sug").onclick = e => {
+  const b = e.target.closest("button");
+  if (!b) return;
+  sel = b.dataset.id; open = null;
+  $("q").value = ""; $("sug").innerHTML = ""; $("box").hidden = true;
+  render();
+};
+$("sb").onclick = () => {
+  $("box").hidden = !$("box").hidden;
+  if (!$("box").hidden) $("q").focus();
+};
+out.onclick = e => {
+  if (e.target.closest("#clear")) { sel = null; render(); return; }
+  if (e.target.closest("#older")) { days += 14; render(); return; }
+  const c = e.target.closest(".top[data-key]");
+  if (!c) return;
+  open = open === c.dataset.key ? null : c.dataset.key;
+  render();
+};
+for (const id of ["latest", "table"]) {
+  $(id).onclick = () => {
+    view = id; open = null; sel = null;
+    for (const b of [$("latest"), $("table")]) b.setAttribute("aria-pressed", b.id === id);
+    render();
+  };
+}
+for (const id of ["g", "x"]) {
+  $(id).onclick = () => {
+    metric = id; open = null;
+    for (const b of [$("g"), $("x")]) b.setAttribute("aria-pressed", b.id === id);
+    render();
+  };
+}
+$("home").onclick = e => {
+  e.preventDefault();
+  view = "latest"; sel = null; open = null; days = 14;
+  for (const b of [$("latest"), $("table")]) b.setAttribute("aria-pressed", b.id === "latest");
+  $("box").hidden = true; $("q").value = ""; $("sug").innerHTML = "";
+  render(); scrollTo({top: 0, behavior: "smooth"});
+};
+load();
+setInterval(load, 120000);
+</script>
+</body>
+</html>

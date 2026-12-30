@@ -1,0 +1,3239 @@
+{
+ "players": {
+  "690107": {
+   "team": "Liverpool",
+   "teamId": 8650
+  },
+  "664500": {
+   "team": "Arsenal",
+   "teamId": 9825
+  },
+  "1168311": {
+   "team": "Brighton & Hove Albion",
+   "teamId": 10204
+  },
+  "1386775": {
+   "team": "Tottenham Hotspur",
+   "teamId": 8586
+  },
+  "1050166": {
+   "team": "Newcastle United",
+   "teamId": 10261
+  },
+  "744494": {
+   "team": "Leeds United",
+   "teamId": 8463
+  },
+  "1339269": {
+   "team": "Fulham",
+   "teamId": 9879
+  },
+  "546252": {
+   "team": "Stoke City",
+   "teamId": 10194
+  },
+  "1183360": {
+   "team": "Cardiff City",
+   "teamId": 8344
+  },
+  "831044": {
+   "team": "Burnley",
+   "teamId": 8191
+  },
+  "935379": {
+   "team": "Tottenham Hotspur",
+   "teamId": 8586
+  },
+  "258269": {
+   "team": "Aston Villa",
+   "teamId": 10252
+  },
+  "1272349": {
+   "team": "Hull City",
+   "teamId": 8667
+  },
+  "1532672": {
+   "team": "Fulham U21",
+   "teamId": 860801
+  },
+  "1231794": {
+   "team": "Bristol City",
+   "teamId": 8427
+  },
+  "1186615": {
+   "team": "Sunderland",
+   "teamId": 8472
+  },
+  "1014602": {
+   "team": "Derby County",
+   "teamId": 10170
+  },
+  "1228408": {
+   "team": "Preston North End",
+   "teamId": 8411
+  },
+  "1051407": {
+   "team": "Leyton Orient",
+   "teamId": 8351
+  },
+  "668793": {
+   "team": "Stoke City",
+   "teamId": 10194
+  },
+  "1338361": {
+   "team": "Union St.Gilloise",
+   "teamId": 7978
+  },
+  "1355206": {
+   "team": "Gent",
+   "teamId": 9991
+  },
+  "1129082": {
+   "team": "Kortrijk",
+   "teamId": 8571
+  },
+  "883719": {
+   "team": "KV Mechelen",
+   "teamId": 8203
+  },
+  "281857": {
+   "team": "Anderlecht",
+   "teamId": 8635
+  },
+  "1104714": {
+   "team": "Lommel",
+   "teamId": 6702
+  },
+  "1081035": {
+   "team": "Francs Borains",
+   "teamId": 96953
+  },
+  "1460169": {
+   "team": "Salzburg",
+   "teamId": 10013
+  },
+  "289140": {
+   "team": "Ried",
+   "teamId": 10017
+  },
+  "1315910": {
+   "team": "Altach",
+   "teamId": 10008
+  },
+  "438825": {
+   "team": "Internacional",
+   "teamId": 8702
+  },
+  "1005369": {
+   "team": "Ludogorets Razgrad",
+   "teamId": 210173
+  },
+  "614167": {
+   "team": "Ludogorets Razgrad",
+   "teamId": 210173
+  },
+  "561838": {
+   "team": "Vancouver FC",
+   "teamId": 1436202
+  },
+  "455620": {
+   "team": "Qingdao Hainiu",
+   "teamId": 4183
+  },
+  "1628516": {
+   "team": "Dinamo Zagreb",
+   "teamId": 10156
+  },
+  "1329499": {
+   "team": "Osijek",
+   "teamId": 10157
+  },
+  "1034817": {
+   "team": "HNK Gorica",
+   "teamId": 206560
+  },
+  "261597": {
+   "team": "Omonia Nicosia",
+   "teamId": 8044
+  },
+  "528409": {
+   "team": "AEK Larnaca",
+   "teamId": 7797
+  },
+  "520670": {
+   "team": "Pafos FC",
+   "teamId": 2137
+  },
+  "748381": {
+   "team": "Apollon Limassol",
+   "teamId": 8003
+  },
+  "259603": {
+   "team": "Anorthosis",
+   "teamId": 6243
+  },
+  "940297": {
+   "team": "Klaksvik",
+   "teamId": 8106
+  },
+  "1334363": {
+   "team": "07 Vestur",
+   "teamId": 167964
+  },
+  "1351171": {
+   "team": "NSÍ Runavík",
+   "teamId": 8110
+  },
+  "1922069": {
+   "team": "Skála",
+   "teamId": 2228
+  },
+  "1735826": {
+   "team": "B68 Toftir",
+   "teamId": 6700
+  },
+  "1338742": {
+   "team": "TB Tvøroyri",
+   "teamId": 4176
+  },
+  "1231591": {
+   "team": "Sigma Olomouc",
+   "teamId": 6461
+  },
+  "1076684": {
+   "team": "Artis Brno",
+   "teamId": 106189
+  },
+  "1549080": {
+   "team": "Jablonec",
+   "teamId": 7758
+  },
+  "1339149": {
+   "team": "Dukla Praha",
+   "teamId": 88657
+  },
+  "1156569": {
+   "team": "Strasbourg",
+   "teamId": 9848
+  },
+  "1717493": {
+   "team": "Toulouse",
+   "teamId": 9941
+  },
+  "1647186": {
+   "team": "Strasbourg",
+   "teamId": 9848
+  },
+  "944385": {
+   "team": "Nice",
+   "teamId": 9831
+  },
+  "1611469": {
+   "team": "Strasbourg",
+   "teamId": 9848
+  },
+  "1644858": {
+   "team": "Greuther Fürth II",
+   "teamId": 94947
+  },
+  "1209228": {
+   "team": "Borussia Dortmund",
+   "teamId": 9789
+  },
+  "1351569": {
+   "team": "Borussia Mönchengladbach",
+   "teamId": 9788
+  },
+  "1717491": {
+   "team": "Eintracht Frankfurt",
+   "teamId": 9810
+  },
+  "1014688": {
+   "team": "Wolfsburg",
+   "teamId": 8721
+  },
+  "647900": {
+   "team": "Wolfsburg",
+   "teamId": 8721
+  },
+  "655095": {
+   "team": "Borussia Mönchengladbach",
+   "teamId": 9788
+  },
+  "531327": {
+   "team": "St. Pauli",
+   "teamId": 8152
+  },
+  "1436271": {
+   "team": "Hannover 96",
+   "teamId": 9904
+  },
+  "118241": {
+   "team": "Hertha BSC",
+   "teamId": 8177
+  },
+  "1005370": {
+   "team": "St. Pauli",
+   "teamId": 8152
+  },
+  "1177212": {
+   "team": "FC Inter Turku",
+   "teamId": 6550
+  },
+  "628816": {
+   "team": "FC København",
+   "teamId": 8391
+  },
+  "1096495": {
+   "team": "AGF",
+   "teamId": 8071
+  },
+  "838494": {
+   "team": "Randers FC",
+   "teamId": 8410
+  },
+  "1385819": {
+   "team": "AC Horsens",
+   "teamId": 9814
+  },
+  "1416377": {
+   "team": "AaB",
+   "teamId": 8470
+  },
+  "1239553": {
+   "team": "Randers FC",
+   "teamId": 8410
+  },
+  "1157905": {
+   "team": "Vejle Boldklub",
+   "teamId": 8231
+  },
+  "1027551": {
+   "team": "Silkeborg",
+   "teamId": 8415
+  },
+  "965327": {
+   "team": "OB",
+   "teamId": 8414
+  },
+  "1083852": {
+   "team": "Silkeborg",
+   "teamId": 8415
+  },
+  "1560738": {
+   "team": "Randers FC",
+   "teamId": 8410
+  },
+  "1316353": {
+   "team": "Kolding IF",
+   "teamId": 6308
+  },
+  "1170034": {
+   "team": "Silkeborg",
+   "teamId": 8415
+  },
+  "1670920": {
+   "team": "Esbjerg fB",
+   "teamId": 8285
+  },
+  "1681806": {
+   "team": "Vendsyssel FF",
+   "teamId": 8615
+  },
+  "1928558": {
+   "team": "FC Nordsjælland U19",
+   "teamId": 2047
+  },
+  "1843409": {
+   "team": "FC Midtjylland U19",
+   "teamId": 6663
+  },
+  "1838809": {
+   "team": "FC København U19",
+   "teamId": 2049
+  },
+  "1315914": {
+   "team": "Fremad Amager",
+   "teamId": 8108
+  },
+  "1135782": {
+   "team": "PAOK Thessaloniki",
+   "teamId": 8619
+  },
+  "614193": {
+   "team": "Asteras Tripolis",
+   "teamId": 80654
+  },
+  "1103937": {
+   "team": "Kifisia FC",
+   "teamId": 488099
+  },
+  "1015654": {
+   "team": "Panetolikos",
+   "teamId": 162386
+  },
+  "961305": {
+   "team": "Asteras Tripolis",
+   "teamId": 80654
+  },
+  "466995": {
+   "team": "Niki Volou",
+   "teamId": 6013
+  },
+  "1167710": {
+   "team": "Panetolikos",
+   "teamId": 162386
+  },
+  "927876": {
+   "team": "GS Marko",
+   "teamId": 1787833
+  },
+  "1251998": {
+   "team": "GS Marko",
+   "teamId": 1787833
+  },
+  "740167": {
+   "team": "IFK Mariehamn",
+   "teamId": 6634
+  },
+  "436079": {
+   "team": "KuPS",
+   "teamId": 1693
+  },
+  "403282": {
+   "team": "FC Lahti",
+   "teamId": 8424
+  },
+  "895555": {
+   "team": "FF Jaro",
+   "teamId": 8473
+  },
+  "1611427": {
+   "team": "IFK Mariehamn",
+   "teamId": 6634
+  },
+  "1667734": {
+   "team": "SJK",
+   "teamId": 162162
+  },
+  "1177032": {
+   "team": "IFK Mariehamn",
+   "teamId": 6634
+  },
+  "1353420": {
+   "team": "IFK Mariehamn",
+   "teamId": 6634
+  },
+  "1352608": {
+   "team": "VPS",
+   "teamId": 6597
+  },
+  "2068511": {
+   "team": "IFK Mariehamn",
+   "teamId": 6634
+  },
+  "485394": {
+   "team": "FF Jaro",
+   "teamId": 8473
+  },
+  "763214": {
+   "team": "Ferencváros",
+   "teamId": 8222
+  },
+  "964217": {
+   "team": "Györi ETO",
+   "teamId": 5755
+  },
+  "825007": {
+   "team": "Víkingur Reykjavík",
+   "teamId": 6017
+  },
+  "293722": {
+   "team": "Fram Reykjavík",
+   "teamId": 6291
+  },
+  "1016540": {
+   "team": "FH Hafnarfjörður",
+   "teamId": 8151
+  },
+  "1109939": {
+   "team": "KA Akureyri",
+   "teamId": 2165
+  },
+  "658458": {
+   "team": "Valur",
+   "teamId": 8064
+  },
+  "862900": {
+   "team": "Keflavík",
+   "teamId": 4472
+  },
+  "1457645": {
+   "team": "ÍBV Vestmannaeyjar",
+   "teamId": 8299
+  },
+  "566351": {
+   "team": "KA Akureyri",
+   "teamId": 2165
+  },
+  "919850": {
+   "team": "Vestri",
+   "teamId": 750462
+  },
+  "1442465": {
+   "team": "Vestri",
+   "teamId": 750462
+  },
+  "187258": {
+   "team": "ÍA Akranes",
+   "teamId": 8004
+  },
+  "1723452": {
+   "team": "Fram Reykjavík",
+   "teamId": 6291
+  },
+  "1231712": {
+   "team": "Brommapojkarna",
+   "teamId": 8501
+  },
+  "1170951": {
+   "team": "Östers IF",
+   "teamId": 8641
+  },
+  "1173296": {
+   "team": "Tvååkers IF",
+   "teamId": 241285
+  },
+  "520664": {
+   "team": "Persija Jakarta",
+   "teamId": 165191
+  },
+  "939780": {
+   "team": "Atalanta",
+   "teamId": 8524
+  },
+  "1607014": {
+   "team": "Fiorentina",
+   "teamId": 8535
+  },
+  "1615459": {
+   "team": "Como",
+   "teamId": 10171
+  },
+  "1014630": {
+   "team": "Bologna",
+   "teamId": 9857
+  },
+  "322003": {
+   "team": "Udinese",
+   "teamId": 8600
+  },
+  "1156568": {
+   "team": "Hellas Verona",
+   "teamId": 9876
+  },
+  "1427017": {
+   "team": "Carrarese",
+   "teamId": 6488
+  },
+  "822589": {
+   "team": "Parma",
+   "teamId": 10167
+  },
+  "1311977": {
+   "team": "Lecce",
+   "teamId": 9888
+  },
+  "1091015": {
+   "team": "Juve Stabia",
+   "teamId": 6106
+  },
+  "837060": {
+   "team": "Västerås SK",
+   "teamId": 6194
+  },
+  "932282": {
+   "team": "Daejeon Hana Citizen",
+   "teamId": 133900
+  },
+  "259307": {
+   "team": "Ulsan HD FC",
+   "teamId": 133896
+  },
+  "1165208": {
+   "team": "Ansan Greeners",
+   "teamId": 821875
+  },
+  "1608454": {
+   "team": "SC Heerenveen",
+   "teamId": 10228
+  },
+  "1109476": {
+   "team": "FC Groningen",
+   "teamId": 8674
+  },
+  "1457824": {
+   "team": "FC Groningen",
+   "teamId": 8674
+  },
+  "1159831": {
+   "team": "Excelsior",
+   "teamId": 10218
+  },
+  "1429600": {
+   "team": "Vitesse",
+   "teamId": 8277
+  },
+  "658222": {
+   "team": "Go Ahead Eagles",
+   "teamId": 6433
+  },
+  "1693295": {
+   "team": "FC Groningen",
+   "teamId": 8674
+  },
+  "1209238": {
+   "team": "FC Emmen",
+   "teamId": 6660
+  },
+  "1720296": {
+   "team": "FC Groningen",
+   "teamId": 8674
+  },
+  "510399": {
+   "team": "Fortuna Sittard",
+   "teamId": 6422
+  },
+  "1603365": {
+   "team": "Excelsior",
+   "teamId": 10218
+  },
+  "1430319": {
+   "team": "Willem II",
+   "teamId": 8525
+  },
+  "1232944": {
+   "team": "FC Den Bosch",
+   "teamId": 9835
+  },
+  "1338070": {
+   "team": "Jong FC Utrecht",
+   "teamId": 278960
+  },
+  "1873039": {
+   "team": "Jong AZ Alkmaar",
+   "teamId": 681217
+  },
+  "1626900": {
+   "team": "Heracles",
+   "teamId": 9791
+  },
+  "1677100": {
+   "team": "FC Dordrecht",
+   "teamId": 6631
+  },
+  "1442050": {
+   "team": "Tromsø",
+   "teamId": 8608
+  },
+  "1231795": {
+   "team": "Tromsø",
+   "teamId": 8608
+  },
+  "1430375": {
+   "team": "Fredrikstad",
+   "teamId": 8417
+  },
+  "1258119": {
+   "team": "Sandefjord",
+   "teamId": 8609
+  },
+  "1156490": {
+   "team": "Tromsø",
+   "teamId": 8608
+  },
+  "1156491": {
+   "team": "Sarpsborg 08",
+   "teamId": 8509
+  },
+  "737084": {
+   "team": "Fredrikstad",
+   "teamId": 8417
+  },
+  "1199736": {
+   "team": "Sandefjord",
+   "teamId": 8609
+  },
+  "1612073": {
+   "team": "Lillestrøm",
+   "teamId": 8476
+  },
+  "1294517": {
+   "team": "Lillestrøm",
+   "teamId": 8476
+  },
+  "1351565": {
+   "team": "Östers IF",
+   "teamId": 8641
+  },
+  "1196237": {
+   "team": "Lillestrøm",
+   "teamId": 8476
+  },
+  "1059253": {
+   "team": "Hødd",
+   "teamId": 7937
+  },
+  "955891": {
+   "team": "Egersund",
+   "teamId": 4722
+  },
+  "1245539": {
+   "team": "Degerfors",
+   "teamId": 6544
+  },
+  "1710568": {
+   "team": "Fredrikstad",
+   "teamId": 8417
+  },
+  "1276180": {
+   "team": "Örgryte",
+   "teamId": 10002
+  },
+  "948063": {
+   "team": "Aalesund",
+   "teamId": 8404
+  },
+  "1245269": {
+   "team": "Odds Ballklubb",
+   "teamId": 7988
+  },
+  "759821": {
+   "team": "Egersund",
+   "teamId": 4722
+  },
+  "932922": {
+   "team": "Bryne",
+   "teamId": 8531
+  },
+  "534665": {
+   "team": "Raufoss",
+   "teamId": 9812
+  },
+  "2097560": {
+   "team": "Start",
+   "teamId": 9919
+  },
+  "1735117": {
+   "team": "Kongsvinger",
+   "teamId": 8179
+  },
+  "1067271": {
+   "team": "Moss",
+   "teamId": 8405
+  },
+  "1338515": {
+   "team": "Strømmen",
+   "teamId": 4249
+  },
+  "1414866": {
+   "team": "Queens Park Rangers",
+   "teamId": 10172
+  },
+  "2388791": {
+   "team": "Brentford U21",
+   "teamId": 2054260
+  },
+  "1845719": {
+   "team": "Aston Villa U18",
+   "teamId": 1113564
+  },
+  "1740741": {
+   "team": "Wingate & Finchley",
+   "teamId": 274594
+  },
+  "1819015": {
+   "team": "Reading U18",
+   "teamId": 1113569
+  },
+  "1134825": {
+   "team": "Lech Poznań",
+   "teamId": 2182
+  },
+  "1184745": {
+   "team": "Górnik Zabrze",
+   "teamId": 8020
+  },
+  "1612523": {
+   "team": "Raków Częstochowa",
+   "teamId": 4024
+  },
+  "1624587": {
+   "team": "Jagiellonia Białystok",
+   "teamId": 1957
+  },
+  "822402": {
+   "team": "Lech Poznań",
+   "teamId": 2182
+  },
+  "614169": {
+   "team": "Lech Poznań",
+   "teamId": 2182
+  },
+  "957086": {
+   "team": "Cracovia",
+   "teamId": 2186
+  },
+  "406506": {
+   "team": "Pogoń Szczecin",
+   "teamId": 8023
+  },
+  "1504741": {
+   "team": "Raków Częstochowa",
+   "teamId": 4024
+  },
+  "892379": {
+   "team": "Lech Poznań",
+   "teamId": 2182
+  },
+  "836685": {
+   "team": "Śląsk Wrocław",
+   "teamId": 8025
+  },
+  "916335": {
+   "team": "Jagiellonia Białystok",
+   "teamId": 1957
+  },
+  "200601": {
+   "team": "Lech Poznań",
+   "teamId": 2182
+  },
+  "805743": {
+   "team": "Raków Częstochowa",
+   "teamId": 4024
+  },
+  "438572": {
+   "team": "Korona Kielce",
+   "teamId": 8245
+  },
+  "320377": {
+   "team": "Wisła Płock",
+   "teamId": 8243
+  },
+  "1552907": {
+   "team": "Lechia Gdańsk",
+   "teamId": 8030
+  },
+  "1135006": {
+   "team": "ŁKS Łódź",
+   "teamId": 8244
+  },
+  "1085674": {
+   "team": "Benfica",
+   "teamId": 9772
+  },
+  "919848": {
+   "team": "Braga",
+   "teamId": 10264
+  },
+  "1388225": {
+   "team": "Vitória de Guimarães",
+   "teamId": 7844
+  },
+  "1072454": {
+   "team": "Estrela da Amadora",
+   "teamId": 1074320
+  },
+  "1367953": {
+   "team": "Farense",
+   "teamId": 6004
+  },
+  "1845388": {
+   "team": "FC Porto U19",
+   "teamId": 607850
+  },
+  "614170": {
+   "team": "Universitatea Cluj",
+   "teamId": 89022
+  },
+  "560584": {
+   "team": "Al-Ettifaq",
+   "teamId": 101915
+  },
+  "931605": {
+   "team": "Celtic",
+   "teamId": 9925
+  },
+  "1366935": {
+   "team": "Motherwell",
+   "teamId": 9927
+  },
+  "1184206": {
+   "team": "Kilmarnock",
+   "teamId": 8597
+  },
+  "1818216": {
+   "team": "Bonnyrigg Rose",
+   "teamId": 183953
+  },
+  "1416594": {
+   "team": "Žilina",
+   "teamId": 6022
+  },
+  "1340909": {
+   "team": "Žilina",
+   "teamId": 6022
+  },
+  "1441362": {
+   "team": "Spartak Trnava",
+   "teamId": 4662
+  },
+  "1658825": {
+   "team": "IFK Värnamo",
+   "teamId": 6181
+  },
+  "1272740": {
+   "team": "Celta Vigo",
+   "teamId": 9910
+  },
+  "1315475": {
+   "team": "Barcelona",
+   "teamId": 8634
+  },
+  "801120": {
+   "team": "Málaga",
+   "teamId": 9864
+  },
+  "497662": {
+   "team": "Celta Vigo",
+   "teamId": 9910
+  },
+  "855641": {
+   "team": "Juventud Torremolinos CF",
+   "teamId": 371716
+  },
+  "737061": {
+   "team": "Servette",
+   "teamId": 9777
+  },
+  "1612762": {
+   "team": "Lugano",
+   "teamId": 7896
+  },
+  "1338075": {
+   "team": "Basel",
+   "teamId": 9931
+  },
+  "1368642": {
+   "team": "Lausanne",
+   "teamId": 7730
+  },
+  "919515": {
+   "team": "Thun",
+   "teamId": 10191
+  },
+  "1104342": {
+   "team": "Thun",
+   "teamId": 10191
+  },
+  "1284496": {
+   "team": "Samsunspor",
+   "teamId": 9750
+  },
+  "1505429": {
+   "team": "Kasımpaşa",
+   "teamId": 4685
+  },
+  "1380079": {
+   "team": "Soma Spor Dernegi",
+   "teamId": 1075468
+  },
+  "883731": {
+   "team": "Sarasota Paradise",
+   "teamId": 1448561
+  },
+  "482204": {
+   "team": "Chicago Fire FC",
+   "teamId": 6397
+  },
+  "885504": {
+   "team": "San Diego FC",
+   "teamId": 1701119
+  },
+  "946703": {
+   "team": "FC Dallas",
+   "teamId": 6399
+  },
+  "171980": {
+   "team": "Red Bull New York",
+   "teamId": 6514
+  },
+  "619365": {
+   "team": "Austin FC",
+   "teamId": 1218886
+  },
+  "1351566": {
+   "team": "Swansea City",
+   "teamId": 10003
+  }
+ },
+ "matches": {
+  "5811850": {
+   "done": true,
+   "kickoff": "2026-12-27T18:15:00.000Z",
+   "url": "/matches/kv-mechelen-vs-zulte-waregem/2qncp1#5811850",
+   "home": "KV Mechelen",
+   "away": "Zulte Waregem",
+   "league": "First Division A"
+  },
+  "5811847": {
+   "done": true,
+   "kickoff": "2026-12-27T15:00:00.000Z",
+   "url": "/matches/lommel-vs-genk/2ax8wc#5811847",
+   "home": "Genk",
+   "away": "Lommel",
+   "league": "First Division A"
+  },
+  "5795577": {
+   "done": true,
+   "kickoff": "2026-12-27T19:00:00.000Z",
+   "url": "/matches/arsenal-vs-crystal-palace/36ytc8#5795577",
+   "home": "Crystal Palace",
+   "away": "Arsenal",
+   "league": "Premier League"
+  },
+  "5887723": {
+   "done": true,
+   "kickoff": "2026-12-27T15:30:00.000Z",
+   "url": "/matches/santa-clara-vs-estrela-da-amadora/7dvqwitj#5887723",
+   "home": "Santa Clara",
+   "away": "Estrela da Amadora",
+   "league": "Liga Portugal"
+  },
+  "5967227": {
+   "done": true,
+   "kickoff": "2026-12-27T18:30:00.000Z",
+   "url": "/matches/hellas-verona-vs-sampdoria/38809f#5967227",
+   "home": "Sampdoria",
+   "away": "Hellas Verona",
+   "league": "Serie B"
+  },
+  "5811848": {
+   "done": true,
+   "kickoff": "2026-12-27T17:30:00.000Z",
+   "url": "/matches/royal-antwerp-vs-gent/3au4i1#5811848",
+   "home": "Gent",
+   "away": "Royal Antwerp",
+   "league": "First Division A"
+  },
+  "5967228": {
+   "done": true,
+   "kickoff": "2026-12-27T14:00:00.000Z",
+   "url": "/matches/carrarese-vs-sudtirol/8tjox42#5967228",
+   "home": "Südtirol",
+   "away": "Carrarese",
+   "league": "Serie B"
+  },
+  "5888155": {
+   "done": true,
+   "kickoff": "2026-12-27T20:30:00.000Z",
+   "url": "/matches/farense-vs-portimonense/2217sa#5888155",
+   "home": "Farense",
+   "away": "Portimonense",
+   "league": "Liga Portugal 2"
+  },
+  "5811845": {
+   "done": true,
+   "kickoff": "2026-12-27T12:30:00.000Z",
+   "url": "/matches/anderlecht-vs-sttruiden/2vcqs1#5811845",
+   "home": "Anderlecht",
+   "away": "St.Truiden",
+   "league": "First Division A"
+  },
+  "5887720": {
+   "done": true,
+   "kickoff": "2026-12-28T18:00:00.000Z",
+   "url": "/matches/maritimo-vs-braga/3gtlwe#5887720",
+   "home": "Marítimo",
+   "away": "Braga",
+   "league": "Liga Portugal"
+  },
+  "5948244": {
+   "done": true,
+   "kickoff": "2026-12-28T15:00:00.000Z",
+   "url": "/matches/st-albans-vs-wingate-finchley/imkj5jm#5948244",
+   "home": "Wingate & Finchley",
+   "away": "St Albans",
+   "league": "Isthmian Premier Division"
+  },
+  "5887724": {
+   "done": true,
+   "kickoff": "2026-12-29T20:45:00.000Z",
+   "url": "/matches/sporting-cp-vs-benfica/35o6xq#5887724",
+   "home": "Benfica",
+   "away": "Sporting CP",
+   "league": "Liga Portugal"
+  },
+  "5837344": {
+   "done": true,
+   "kickoff": "2026-12-29T19:45:00.000Z",
+   "url": "/matches/leicester-city-vs-leyton-orient/29izjt#5837344",
+   "home": "Leyton Orient",
+   "away": "Leicester",
+   "league": "League One"
+  },
+  "5837040": {
+   "done": true,
+   "kickoff": "2026-12-29T19:45:00.000Z",
+   "url": "/matches/preston-north-end-vs-west-bromwich-albion/2er2a4#5837040",
+   "home": "West Brom",
+   "away": "Preston",
+   "league": "Championship"
+  },
+  "5837031": {
+   "done": true,
+   "kickoff": "2026-12-29T19:45:00.000Z",
+   "url": "/matches/bristol-city-vs-stoke-city/2v8bgu#5837031",
+   "home": "Bristol City",
+   "away": "Stoke",
+   "league": "Championship"
+  },
+  "5837032": {
+   "done": true,
+   "kickoff": "2026-12-29T19:45:00.000Z",
+   "url": "/matches/burnley-vs-lincoln-city/2a8xsp#5837032",
+   "home": "Burnley",
+   "away": "Lincoln",
+   "league": "Championship"
+  },
+  "5795590": {
+   "done": true,
+   "kickoff": "2026-12-29T19:30:00.000Z",
+   "url": "/matches/leeds-united-vs-hull-city/2fd1z6#5795590",
+   "home": "Hull",
+   "away": "Leeds",
+   "league": "Premier League"
+  },
+  "5837038": {
+   "done": true,
+   "kickoff": "2026-12-29T19:45:00.000Z",
+   "url": "/matches/swansea-city-vs-queens-park-rangers/3d6h1w#5837038",
+   "home": "Swansea",
+   "away": "QPR",
+   "league": "Championship"
+  },
+  "5795594": {
+   "done": true,
+   "kickoff": "2026-12-29T19:30:00.000Z",
+   "url": "/matches/tottenham-hotspur-vs-brighton-hove-albion/2x42vj#5795594",
+   "home": "Tottenham",
+   "away": "Brighton",
+   "league": "Premier League"
+  },
+  "5837033": {
+   "done": true,
+   "kickoff": "2026-12-29T19:45:00.000Z",
+   "url": "/matches/sheffield-united-vs-derby-county/2xizwz#5837033",
+   "home": "Derby",
+   "away": "Sheff Utd",
+   "league": "Championship"
+  },
+  "5795585": {
+   "done": false,
+   "kickoff": "2026-12-30T20:15:00.000Z",
+   "url": "/matches/liverpool-vs-aston-villa/2ydbmv#5795585",
+   "home": "Aston Villa",
+   "away": "Liverpool",
+   "league": "Premier League"
+  },
+  "5795593": {
+   "done": false,
+   "kickoff": "2026-12-30T19:30:00.000Z",
+   "url": "/matches/nottingham-forest-vs-newcastle-united/3gocct#5795593",
+   "home": "Newcastle",
+   "away": "Nottm Forest",
+   "league": "Premier League"
+  },
+  "1000021505": {
+   "done": false,
+   "kickoff": "2026-12-31T13:10:00.000Z",
+   "url": "/matches/al-ettifaq-vs-al-fayha/2zo9s0c9#1000021505",
+   "home": "Al-Ettifaq",
+   "away": "Al-Fayha",
+   "league": "Saudi Pro League"
+  },
+  "5795589": {
+   "done": false,
+   "kickoff": "2026-12-30T19:30:00.000Z",
+   "url": "/matches/arsenal-vs-fulham/37l643#5795589",
+   "home": "Fulham",
+   "away": "Arsenal",
+   "league": "Premier League"
+  },
+  "6739516": {
+   "done": false,
+   "kickoff": "2026-12-31T11:00:00.000Z",
+   "url": "/matches/felgueiras-1932-vs-estrela-da-amadora/favt0fkr#6739516",
+   "home": "Felgueiras 1932",
+   "away": "Estrela da Amadora",
+   "league": "Taca de Portugal"
+  },
+  "5794019": {
+   "done": false,
+   "kickoff": "2026-12-30T19:45:00.000Z",
+   "url": "/matches/celtic-vs-dundee-united/39gld2#5794019",
+   "home": "Dundee United",
+   "away": "Celtic",
+   "league": "Premiership"
+  },
+  "5794018": {
+   "done": false,
+   "kickoff": "2026-12-30T19:45:00.000Z",
+   "url": "/matches/aberdeen-vs-motherwell/2sxeh1#5794018",
+   "home": "Aberdeen",
+   "away": "Motherwell",
+   "league": "Premiership"
+  },
+  "5795592": {
+   "done": false,
+   "kickoff": "2026-12-30T19:30:00.000Z",
+   "url": "/matches/sunderland-vs-manchester-united/2wgr5i#5795592",
+   "home": "Man United",
+   "away": "Sunderland",
+   "league": "Premier League"
+  },
+  "5794021": {
+   "done": false,
+   "kickoff": "2026-12-30T19:45:00.000Z",
+   "url": "/matches/falkirk-vs-kilmarnock/2g086q#5794021",
+   "home": "Kilmarnock",
+   "away": "Falkirk",
+   "league": "Premiership"
+  },
+  "5837356": {
+   "done": false,
+   "kickoff": "2027-01-01T15:00:00.000Z",
+   "url": "/matches/leyton-orient-vs-oxford-united/2e2ymj#5837356",
+   "home": "Leyton Orient",
+   "away": "Oxford Utd",
+   "league": "League One"
+  },
+  "5837046": {
+   "done": false,
+   "kickoff": "2027-01-01T15:00:00.000Z",
+   "url": "/matches/preston-north-end-vs-middlesbrough/2dmxz9#5837046",
+   "home": "Middlesbrough",
+   "away": "Preston",
+   "league": "Championship"
+  },
+  "5837043": {
+   "done": false,
+   "kickoff": "2027-01-01T15:00:00.000Z",
+   "url": "/matches/bristol-city-vs-west-ham-united/2ev37n#5837043",
+   "home": "Bristol City",
+   "away": "West Ham",
+   "league": "Championship"
+  },
+  "5837044": {
+   "done": false,
+   "kickoff": "2027-01-01T17:30:00.000Z",
+   "url": "/matches/burnley-vs-sheffield-united/2cid6h#5837044",
+   "home": "Burnley",
+   "away": "Sheff Utd",
+   "league": "Championship"
+  },
+  "5795600": {
+   "done": false,
+   "kickoff": "2027-01-01T20:00:00.000Z",
+   "url": "/matches/leeds-united-vs-everton/2fdf72#5795600",
+   "home": "Leeds",
+   "away": "Everton",
+   "league": "Premier League"
+  },
+  "5837050": {
+   "done": false,
+   "kickoff": "2027-01-01T15:00:00.000Z",
+   "url": "/matches/charlton-athletic-vs-swansea-city/2tdyps#5837050",
+   "home": "Swansea",
+   "away": "Charlton",
+   "league": "Championship"
+  },
+  "5837045": {
+   "done": false,
+   "kickoff": "2027-01-01T15:00:00.000Z",
+   "url": "/matches/blackburn-rovers-vs-derby-county/2xi6v0#5837045",
+   "home": "Derby",
+   "away": "Blackburn",
+   "league": "Championship"
+  },
+  "5837051": {
+   "done": false,
+   "kickoff": "2027-01-01T15:00:00.000Z",
+   "url": "/matches/watford-vs-queens-park-rangers/3ayekg#5837051",
+   "home": "Watford",
+   "away": "QPR",
+   "league": "Championship"
+  },
+  "5837052": {
+   "done": false,
+   "kickoff": "2027-01-01T15:00:00.000Z",
+   "url": "/matches/west-bromwich-albion-vs-stoke-city/2xthw2#5837052",
+   "home": "West Brom",
+   "away": "Stoke",
+   "league": "Championship"
+  }
+ },
+ "stats": {
+  "690107": {
+   "total": 10,
+   "league": "Premier League",
+   "season": "2026/2027",
+   "matches": 16,
+   "goals": 7,
+   "xg": "9.77"
+  },
+  "664500": {
+   "total": 4,
+   "league": "Premier League",
+   "season": "2026/2027",
+   "matches": 13,
+   "goals": 0,
+   "xg": "2.01"
+  },
+  "1168311": {
+   "total": 5,
+   "league": "Premier League",
+   "season": "2026/2027",
+   "matches": 17,
+   "goals": 4,
+   "xg": "3.60"
+  },
+  "1386775": {
+   "total": 1,
+   "league": "Premier League",
+   "season": "2026/2027",
+   "matches": 10,
+   "goals": 1,
+   "xg": "0.45"
+  },
+  "1050166": {
+   "total": 2,
+   "league": "Premier League",
+   "season": "2026/2027",
+   "matches": 12,
+   "goals": 2,
+   "xg": "1.21"
+  },
+  "744494": {
+   "total": 0,
+   "league": "Premier League",
+   "season": "2026/2027",
+   "matches": 14,
+   "goals": 0,
+   "xg": "0.30"
+  },
+  "1339269": {
+   "total": 1,
+   "league": "Premier League",
+   "season": "2026/2027",
+   "matches": 11,
+   "goals": 1,
+   "xg": "0.95"
+  },
+  "546252": {
+   "total": 0,
+   "league": "Championship",
+   "season": "2026/2027",
+   "matches": 24,
+   "goals": null,
+   "xg": null
+  },
+  "1183360": {
+   "league": "Championship",
+   "season": "2026/2027",
+   "matches": 18,
+   "goals": 7,
+   "xg": "11.12"
+  },
+  "831044": {
+   "total": 0,
+   "league": "Championship",
+   "season": "2026/2027",
+   "matches": 12,
+   "goals": 0,
+   "xg": "0.20"
+  },
+  "935379": {
+   "total": 0,
+   "league": "Premier League",
+   "season": "2026/2027",
+   "matches": 10,
+   "goals": 0,
+   "xg": null
+  },
+  "258269": {
+   "total": 0,
+   "league": "Premier League",
+   "season": "2026/2027",
+   "matches": 14,
+   "goals": 0,
+   "xg": "0.60"
+  },
+  "1272349": {
+   "total": 1,
+   "league": "Premier League",
+   "season": "2026/2027",
+   "matches": 11,
+   "goals": 0,
+   "xg": "0.18"
+  },
+  "1532672": {
+   "total": null,
+   "league": "Premier League 2",
+   "season": "2026/2027",
+   "matches": 2,
+   "goals": 0,
+   "xg": null
+  },
+  "1231794": {
+   "total": 0,
+   "league": "Championship",
+   "season": "2026/2027",
+   "matches": 10,
+   "goals": 0,
+   "xg": "0.35"
+  },
+  "1186615": {
+   "total": 0,
+   "league": "Premier League",
+   "season": "2025/2026",
+   "matches": 3,
+   "goals": null,
+   "xg": null
+  },
+  "1014602": {
+   "total": 0,
+   "league": "Championship",
+   "season": "2026/2027",
+   "matches": 20,
+   "goals": null,
+   "xg": null
+  },
+  "1228408": {
+   "total": 3,
+   "league": "Championship",
+   "season": "2026/2027",
+   "matches": 15,
+   "goals": 2,
+   "xg": "2.70"
+  },
+  "1051407": {
+   "total": 0,
+   "league": "EFL Trophy",
+   "season": "2026/2027",
+   "matches": 1,
+   "goals": null,
+   "xg": null
+  },
+  "668793": {
+   "total": 0,
+   "league": "Championship",
+   "season": "2026/2027",
+   "matches": 8,
+   "goals": 0,
+   "xg": "0.17"
+  },
+  "1338361": {
+   "total": 7,
+   "league": "First Division A",
+   "season": "2026/2027",
+   "matches": 16,
+   "goals": 3,
+   "xg": "3.58"
+  },
+  "1355206": {
+   "total": 4,
+   "league": "First Division A",
+   "season": "2026/2027",
+   "matches": 16,
+   "goals": 3,
+   "xg": "2.03"
+  },
+  "1129082": {
+   "total": 1,
+   "league": "First Division A",
+   "season": "2026/2027",
+   "matches": 9,
+   "goals": 1,
+   "xg": "0.10"
+  },
+  "883719": {
+   "total": 1,
+   "league": "First Division A",
+   "season": "2026/2027",
+   "matches": 15,
+   "goals": 0,
+   "xg": "0.55"
+  },
+  "281857": {
+   "total": 1,
+   "league": "First Division A",
+   "season": "2026/2027",
+   "matches": 15,
+   "goals": 0,
+   "xg": "0.84"
+  },
+  "1104714": {
+   "total": 0,
+   "league": "First Division A",
+   "season": "2026/2027",
+   "matches": 4,
+   "goals": 0,
+   "xg": "0.16"
+  },
+  "1081035": {
+   "total": null,
+   "league": "First Division B",
+   "season": "2025/2026",
+   "matches": 25,
+   "goals": 5,
+   "xg": "4.09"
+  },
+  "1460169": {
+   "total": 0,
+   "league": "Bundesliga",
+   "season": "2026/2027",
+   "matches": 1,
+   "goals": 0,
+   "xg": null
+  },
+  "289140": {
+   "total": 7,
+   "league": "Bundesliga",
+   "season": "2026/2027",
+   "matches": 10,
+   "goals": 6,
+   "xg": "4.62"
+  },
+  "1315910": {
+   "total": 0,
+   "league": "Bundesliga",
+   "season": "2026/2027",
+   "matches": 6,
+   "goals": 0,
+   "xg": "0.12"
+  },
+  "438825": {
+   "total": 0,
+   "league": "Super League",
+   "season": "2025/2026",
+   "matches": 18,
+   "goals": 0,
+   "xg": null
+  },
+  "1005369": {
+   "total": 0,
+   "league": "First Professional League",
+   "season": "2026/2027",
+   "matches": 12,
+   "goals": 0,
+   "xg": null
+  },
+  "614167": {
+   "total": 0,
+   "league": "First Professional League",
+   "season": "2026/2027",
+   "matches": 11,
+   "goals": 0,
+   "xg": null
+  },
+  "561838": {
+   "total": 0,
+   "league": "Premier League",
+   "season": "2026",
+   "matches": 10,
+   "goals": 0,
+   "xg": null
+  },
+  "455620": {
+   "total": 5,
+   "league": "Super League",
+   "season": "2026",
+   "matches": 25,
+   "goals": 5,
+   "xg": null
+  },
+  "1628516": {
+   "total": 0,
+   "league": "HNL",
+   "season": "2026/2027",
+   "matches": 15,
+   "goals": 0,
+   "xg": null
+  },
+  "1329499": {
+   "total": 0,
+   "league": "HNL",
+   "season": "2026/2027",
+   "matches": 5,
+   "goals": 0,
+   "xg": null
+  },
+  "1034817": {
+   "total": 0,
+   "league": "HNL",
+   "season": "2026/2027",
+   "matches": 13,
+   "goals": 0,
+   "xg": null
+  },
+  "261597": {
+   "total": 5,
+   "league": "Cyprus League",
+   "season": "2026/2027",
+   "matches": 14,
+   "goals": 3,
+   "xg": null
+  },
+  "528409": {
+   "total": 1,
+   "league": "Cyprus League",
+   "season": "2026/2027",
+   "matches": 14,
+   "goals": 0,
+   "xg": null
+  },
+  "520670": {
+   "total": 2,
+   "league": "Cyprus League",
+   "season": "2026/2027",
+   "matches": 13,
+   "goals": 1,
+   "xg": null
+  },
+  "748381": {
+   "total": 2,
+   "league": "Cyprus League",
+   "season": "2026/2027",
+   "matches": 14,
+   "goals": 2,
+   "xg": null
+  },
+  "259603": {
+   "total": 0,
+   "league": "Cyprus League",
+   "season": "2026/2027",
+   "matches": 2,
+   "goals": 0,
+   "xg": null
+  },
+  "940297": {
+   "total": 1,
+   "league": "Premier League",
+   "season": "2026",
+   "matches": 9,
+   "goals": 0,
+   "xg": null
+  },
+  "1334363": {
+   "total": null,
+   "league": "Premier League",
+   "season": "2026",
+   "matches": 21,
+   "goals": 5,
+   "xg": null
+  },
+  "1351171": {
+   "total": 0,
+   "league": "Premier League",
+   "season": "2026",
+   "matches": 15,
+   "goals": 0,
+   "xg": null
+  },
+  "1922069": {
+   "total": null,
+   "league": "Premier League",
+   "season": "2026",
+   "matches": 3,
+   "goals": 0,
+   "xg": null
+  },
+  "1735826": {
+   "total": null,
+   "league": null,
+   "season": null,
+   "matches": null,
+   "goals": null,
+   "xg": null
+  },
+  "1338742": {
+   "total": 0,
+   "league": null,
+   "season": null,
+   "matches": null,
+   "goals": null,
+   "xg": null
+  },
+  "1231591": {
+   "total": 2,
+   "league": "1. Liga",
+   "season": "2026/2027",
+   "matches": 11,
+   "goals": 2,
+   "xg": null
+  },
+  "1076684": {
+   "total": 0,
+   "league": "1. Liga",
+   "season": "2026/2027",
+   "matches": 13,
+   "goals": 0,
+   "xg": null
+  },
+  "1549080": {
+   "total": 0,
+   "league": "1. Liga",
+   "season": "2026/2027",
+   "matches": 8,
+   "goals": 0,
+   "xg": null
+  },
+  "1339149": {
+   "total": 5,
+   "league": "1. Liga",
+   "season": "2025/2026",
+   "matches": 4,
+   "goals": 0,
+   "xg": null
+  },
+  "1156569": {
+   "total": 3,
+   "league": "Ligue 1",
+   "season": "2026/2027",
+   "matches": 11,
+   "goals": 1,
+   "xg": "2.15"
+  },
+  "1717493": {
+   "total": 3,
+   "league": "Ligue 1",
+   "season": "2026/2027",
+   "matches": 11,
+   "goals": 2,
+   "xg": "1.23"
+  },
+  "1647186": {
+   "total": 0,
+   "league": "Ligue 1",
+   "season": "2026/2027",
+   "matches": 9,
+   "goals": 0,
+   "xg": "0.02"
+  },
+  "944385": {
+   "total": 0,
+   "league": "Ligue 1",
+   "season": "2026/2027",
+   "matches": 6,
+   "goals": 0,
+   "xg": null
+  },
+  "1611469": {
+   "total": 0,
+   "league": "Ligue 1",
+   "season": "2026/2027",
+   "matches": 1,
+   "goals": 0,
+   "xg": null
+  },
+  "1644858": {
+   "total": null,
+   "league": null,
+   "season": null,
+   "matches": null,
+   "goals": null,
+   "xg": null
+  },
+  "1209228": {
+   "total": 2,
+   "league": "Bundesliga",
+   "season": "2026/2027",
+   "matches": 12,
+   "goals": 1,
+   "xg": "0.55"
+  },
+  "1351569": {
+   "total": 4,
+   "league": "Bundesliga",
+   "season": "2026/2027",
+   "matches": 10,
+   "goals": 2,
+   "xg": "2.44"
+  },
+  "1717491": {
+   "total": 0,
+   "league": "Bundesliga",
+   "season": "2026/2027",
+   "matches": 4,
+   "goals": 0,
+   "xg": null
+  },
+  "1014688": {
+   "total": 5,
+   "league": "2. Bundesliga",
+   "season": "2026/2027",
+   "matches": 16,
+   "goals": 5,
+   "xg": "2.77"
+  },
+  "647900": {
+   "total": 1,
+   "league": "2. Bundesliga",
+   "season": "2026/2027",
+   "matches": 5,
+   "goals": 1,
+   "xg": "0.13"
+  },
+  "655095": {
+   "total": 1,
+   "league": "Bundesliga",
+   "season": "2026/2027",
+   "matches": 11,
+   "goals": 1,
+   "xg": "0.79"
+  },
+  "531327": {
+   "total": 1,
+   "league": "2. Bundesliga",
+   "season": "2026/2027",
+   "matches": 14,
+   "goals": 1,
+   "xg": "0.62"
+  },
+  "1436271": {
+   "total": 0,
+   "league": "2. Bundesliga",
+   "season": "2026/2027",
+   "matches": 14,
+   "goals": 0,
+   "xg": "1.22"
+  },
+  "118241": {
+   "total": 1,
+   "league": "2. Bundesliga",
+   "season": "2026/2027",
+   "matches": 7,
+   "goals": 1,
+   "xg": "3.07"
+  },
+  "1005370": {
+   "total": 3,
+   "league": "2. Bundesliga",
+   "season": "2026/2027",
+   "matches": 6,
+   "goals": 1,
+   "xg": "0.16"
+  },
+  "1177212": {
+   "total": 11,
+   "league": "Veikkausliiga",
+   "season": "2026",
+   "matches": 31,
+   "goals": 10,
+   "xg": null
+  },
+  "628816": {
+   "total": 2,
+   "league": "Superligaen",
+   "season": "2026/2027",
+   "matches": 17,
+   "goals": 2,
+   "xg": "0.87"
+  },
+  "1096495": {
+   "total": 0,
+   "league": "Superligaen",
+   "season": "2026/2027",
+   "matches": 16,
+   "goals": 0,
+   "xg": "0.14"
+  },
+  "838494": {
+   "total": 0,
+   "league": "Superligaen",
+   "season": "2026/2027",
+   "matches": 9,
+   "goals": 0,
+   "xg": "0.15"
+  },
+  "1385819": {
+   "total": 0,
+   "league": "Superligaen",
+   "season": "2026/2027",
+   "matches": 16,
+   "goals": 0,
+   "xg": "0.36"
+  },
+  "1416377": {
+   "total": 1,
+   "league": "1. Division",
+   "season": "2026/2027",
+   "matches": 17,
+   "goals": 1,
+   "xg": null
+  },
+  "1239553": {
+   "total": 2,
+   "league": "Superligaen",
+   "season": "2026/2027",
+   "matches": 8,
+   "goals": 0,
+   "xg": "0.90"
+  },
+  "1157905": {
+   "total": 1,
+   "league": "1. Division",
+   "season": "2026/2027",
+   "matches": 12,
+   "goals": 1,
+   "xg": null
+  },
+  "1027551": {
+   "total": 1,
+   "league": "Superligaen",
+   "season": "2026/2027",
+   "matches": 15,
+   "goals": 1,
+   "xg": "1.71"
+  },
+  "965327": {
+   "total": 4,
+   "league": "Superligaen",
+   "season": "2026/2027",
+   "matches": 10,
+   "goals": 2,
+   "xg": "2.69"
+  },
+  "1083852": {
+   "total": null,
+   "league": null,
+   "season": null,
+   "matches": null,
+   "goals": null,
+   "xg": "1.23"
+  },
+  "1560738": {
+   "total": 0,
+   "league": "Superligaen",
+   "season": "2026/2027",
+   "matches": 4,
+   "goals": 0,
+   "xg": null
+  },
+  "1316353": {
+   "total": 0,
+   "league": "1. Division",
+   "season": "2026/2027",
+   "matches": 12,
+   "goals": 0,
+   "xg": null
+  },
+  "1170034": {
+   "total": 0,
+   "league": "Superligaen",
+   "season": "2026/2027",
+   "matches": 1,
+   "goals": 0,
+   "xg": null
+  },
+  "1670920": {
+   "total": 1,
+   "league": "1. Division",
+   "season": "2026/2027",
+   "matches": 3,
+   "goals": 0,
+   "xg": null
+  },
+  "1681806": {
+   "total": 0,
+   "league": "1. Division",
+   "season": "2026/2027",
+   "matches": 14,
+   "goals": 0,
+   "xg": null
+  },
+  "1928558": {
+   "total": 0,
+   "league": null,
+   "season": null,
+   "matches": null,
+   "goals": null,
+   "xg": null
+  },
+  "1843409": {
+   "total": null,
+   "league": null,
+   "season": null,
+   "matches": null,
+   "goals": null,
+   "xg": null
+  },
+  "1838809": {
+   "total": null,
+   "league": null,
+   "season": null,
+   "matches": null,
+   "goals": null,
+   "xg": null
+  },
+  "1315914": {
+   "total": null,
+   "league": "2. Division",
+   "season": "2025/2026",
+   "matches": 0,
+   "goals": 1,
+   "xg": null
+  },
+  "1135782": {
+   "total": 1,
+   "league": "Super League",
+   "season": "2026/2027",
+   "matches": 4,
+   "goals": 1,
+   "xg": "0.35"
+  },
+  "614193": {
+   "total": 0,
+   "league": "Super League",
+   "season": "2026/2027",
+   "matches": 9,
+   "goals": 0,
+   "xg": "0.17"
+  },
+  "1103937": {
+   "total": 1,
+   "league": "Super League",
+   "season": "2026/2027",
+   "matches": 13,
+   "goals": 0,
+   "xg": "0.82"
+  },
+  "1015654": {
+   "total": 2,
+   "league": "Super League",
+   "season": "2026/2027",
+   "matches": 9,
+   "goals": 2,
+   "xg": "0.69"
+  },
+  "961305": {
+   "total": 3,
+   "league": "Super League",
+   "season": "2026/2027",
+   "matches": 11,
+   "goals": 2,
+   "xg": "1.95"
+  },
+  "466995": {
+   "total": 0,
+   "league": "Cyprus League",
+   "season": "2025/2026",
+   "matches": 27,
+   "goals": 0,
+   "xg": null
+  },
+  "1167710": {
+   "total": 0,
+   "league": "Super League",
+   "season": "2026/2027",
+   "matches": 5,
+   "goals": 0,
+   "xg": "0.07"
+  },
+  "927876": {
+   "total": 1,
+   "league": "Super League 2",
+   "season": "2026/2027",
+   "matches": 0,
+   "goals": 1,
+   "xg": null
+  },
+  "1251998": {
+   "total": 1,
+   "league": "Super League 2",
+   "season": "2026/2027",
+   "matches": 0,
+   "goals": 1,
+   "xg": null
+  },
+  "740167": {
+   "total": 1,
+   "league": "Championship",
+   "season": "2025/2026",
+   "matches": 11,
+   "goals": 0,
+   "xg": null
+  },
+  "436079": {
+   "total": 5,
+   "league": "Veikkausliiga",
+   "season": "2026",
+   "matches": 25,
+   "goals": 3,
+   "xg": null
+  },
+  "403282": {
+   "total": 4,
+   "league": "Veikkausliiga",
+   "season": "2026",
+   "matches": 23,
+   "goals": 1,
+   "xg": null
+  },
+  "895555": {
+   "total": 0,
+   "league": "Veikkausliiga",
+   "season": "2026",
+   "matches": 14,
+   "goals": 0,
+   "xg": null
+  },
+  "1611427": {
+   "total": 2,
+   "league": "Veikkausliiga",
+   "season": "2026",
+   "matches": 9,
+   "goals": 2,
+   "xg": null
+  },
+  "1667734": {
+   "total": 0,
+   "league": "Veikkausliiga",
+   "season": "2026",
+   "matches": 7,
+   "goals": 0,
+   "xg": null
+  },
+  "1177032": {
+   "total": 7,
+   "league": "Veikkausliiga",
+   "season": "2026",
+   "matches": 21,
+   "goals": 4,
+   "xg": null
+  },
+  "1353420": {
+   "total": 2,
+   "league": "Veikkausliiga",
+   "season": "2026",
+   "matches": 17,
+   "goals": 2,
+   "xg": null
+  },
+  "1352608": {
+   "total": 2,
+   "league": "Veikkausliiga",
+   "season": "2026",
+   "matches": 10,
+   "goals": 1,
+   "xg": null
+  },
+  "2068511": {
+   "total": 0,
+   "league": "Veikkausliiga",
+   "season": "2026",
+   "matches": 14,
+   "goals": 0,
+   "xg": null
+  },
+  "485394": {
+   "total": 0,
+   "league": "Veikkausliiga",
+   "season": "2026",
+   "matches": 10,
+   "goals": 0,
+   "xg": null
+  },
+  "763214": {
+   "total": 2,
+   "league": "NB I",
+   "season": "2026/2027",
+   "matches": 6,
+   "goals": 0,
+   "xg": null
+  },
+  "964217": {
+   "total": null,
+   "league": "NB I",
+   "season": "2025/2026",
+   "matches": 10,
+   "goals": 0,
+   "xg": null
+  },
+  "825007": {
+   "total": 0,
+   "league": "Besta deildin",
+   "season": "2026",
+   "matches": 22,
+   "goals": 0,
+   "xg": null
+  },
+  "293722": {
+   "total": 1,
+   "league": "Besta deildin",
+   "season": "2026",
+   "matches": 19,
+   "goals": 1,
+   "xg": null
+  },
+  "1016540": {
+   "total": 0,
+   "league": "Besta deildin",
+   "season": "2026",
+   "matches": 6,
+   "goals": 0,
+   "xg": null
+  },
+  "1109939": {
+   "total": 0,
+   "league": "Besta deildin",
+   "season": "2026",
+   "matches": 12,
+   "goals": 0,
+   "xg": null
+  },
+  "658458": {
+   "total": 0,
+   "league": "Besta deildin",
+   "season": "2026",
+   "matches": 18,
+   "goals": 2,
+   "xg": null
+  },
+  "862900": {
+   "total": 0,
+   "league": "Besta deildin",
+   "season": "2026",
+   "matches": 9,
+   "goals": 0,
+   "xg": null
+  },
+  "1457645": {
+   "total": 1,
+   "league": "Besta deildin",
+   "season": "2026",
+   "matches": 26,
+   "goals": 1,
+   "xg": null
+  },
+  "566351": {
+   "total": 1,
+   "league": "Besta deildin",
+   "season": "2026",
+   "matches": 16,
+   "goals": 1,
+   "xg": null
+  },
+  "919850": {
+   "total": 3,
+   "league": "1. Deild",
+   "season": "2026",
+   "matches": 0,
+   "goals": 2,
+   "xg": null
+  },
+  "1442465": {
+   "total": 3,
+   "league": "1. Deild",
+   "season": "2026",
+   "matches": 0,
+   "goals": 3,
+   "xg": null
+  },
+  "187258": {
+   "total": 0,
+   "league": "Besta deildin",
+   "season": "2026",
+   "matches": 20,
+   "goals": 0,
+   "xg": null
+  },
+  "1723452": {
+   "total": 3,
+   "league": "Besta deildin",
+   "season": "2026",
+   "matches": 23,
+   "goals": 3,
+   "xg": null
+  },
+  "1231712": {
+   "total": 0,
+   "league": "Allsvenskan",
+   "season": "2026",
+   "matches": 29,
+   "goals": 1,
+   "xg": "2.60"
+  },
+  "1170951": {
+   "total": 1,
+   "league": "Superettan",
+   "season": "2026",
+   "matches": 18,
+   "goals": 1,
+   "xg": null
+  },
+  "1173296": {
+   "total": 1,
+   "league": "Ettan Soedra",
+   "season": "2026",
+   "matches": 0,
+   "goals": 1,
+   "xg": null
+  },
+  "520664": {
+   "total": 13,
+   "league": "Super League",
+   "season": "2026/2027",
+   "matches": 16,
+   "goals": 12,
+   "xg": null
+  },
+  "939780": {
+   "total": null,
+   "league": "Serie A",
+   "season": "2025/2026",
+   "matches": 28,
+   "goals": 1,
+   "xg": null
+  },
+  "1607014": {
+   "total": 4,
+   "league": "Serie A",
+   "season": "2026/2027",
+   "matches": 14,
+   "goals": 3,
+   "xg": "3.41"
+  },
+  "1615459": {
+   "total": 0,
+   "league": "Serie A",
+   "season": "2026/2027",
+   "matches": 2,
+   "goals": 0,
+   "xg": null
+  },
+  "1014630": {
+   "total": 0,
+   "league": "Serie A",
+   "season": "2026/2027",
+   "matches": 5,
+   "goals": 0,
+   "xg": "0.13"
+  },
+  "322003": {
+   "total": 1,
+   "league": "Serie A",
+   "season": "2026/2027",
+   "matches": 16,
+   "goals": 1,
+   "xg": "0.65"
+  },
+  "1156568": {
+   "total": 6,
+   "league": "Serie B",
+   "season": "2026/2027",
+   "matches": 17,
+   "goals": 5,
+   "xg": "4.10"
+  },
+  "1427017": {
+   "total": 2,
+   "league": "Serie B",
+   "season": "2026/2027",
+   "matches": 19,
+   "goals": 2,
+   "xg": "1.71"
+  },
+  "822589": {
+   "total": 1,
+   "league": "Serie A",
+   "season": "2026/2027",
+   "matches": 11,
+   "goals": 1,
+   "xg": "0.32"
+  },
+  "1311977": {
+   "total": 1,
+   "league": "Serie A",
+   "season": "2026/2027",
+   "matches": 14,
+   "goals": 1,
+   "xg": "1.53"
+  },
+  "1091015": {
+   "total": 0,
+   "league": "Serie B",
+   "season": "2026/2027",
+   "matches": 17,
+   "goals": 0,
+   "xg": "1.45"
+  },
+  "837060": {
+   "total": 1,
+   "league": "Allsvenskan",
+   "season": "2026",
+   "matches": 22,
+   "goals": 1,
+   "xg": "4.34"
+  },
+  "932282": {
+   "total": 0,
+   "league": "K-League 1",
+   "season": "2026",
+   "matches": 38,
+   "goals": 7,
+   "xg": "7.65"
+  },
+  "259307": {
+   "total": 0,
+   "league": "K-League 1",
+   "season": "2026",
+   "matches": 36,
+   "goals": 0,
+   "xg": "0.89"
+  },
+  "1165208": {
+   "total": 0,
+   "league": "K League 2",
+   "season": "2026",
+   "matches": 29,
+   "goals": 0,
+   "xg": null
+  },
+  "1608454": {
+   "total": 0,
+   "league": "Eredivisie",
+   "season": "2026/2027",
+   "matches": 14,
+   "goals": 0,
+   "xg": "1.28"
+  },
+  "1109476": {
+   "total": 4,
+   "league": "Eredivisie",
+   "season": "2026/2027",
+   "matches": 15,
+   "goals": 4,
+   "xg": "2.13"
+  },
+  "1457824": {
+   "total": null,
+   "league": "Eredivisie",
+   "season": "2025/2026",
+   "matches": 1,
+   "goals": 0,
+   "xg": null
+  },
+  "1159831": {
+   "total": 2,
+   "league": "Eredivisie",
+   "season": "2026/2027",
+   "matches": 15,
+   "goals": 2,
+   "xg": "0.83"
+  },
+  "1429600": {
+   "total": 0,
+   "league": "Eerste Divisie",
+   "season": "2026/2027",
+   "matches": 13,
+   "goals": 0,
+   "xg": null
+  },
+  "658222": {
+   "total": 4,
+   "league": "Eredivisie",
+   "season": "2026/2027",
+   "matches": 17,
+   "goals": 4,
+   "xg": "3.78"
+  },
+  "1693295": {
+   "total": 0,
+   "league": "Eredivisie",
+   "season": "2026/2027",
+   "matches": 4,
+   "goals": 0,
+   "xg": null
+  },
+  "1209238": {
+   "total": 15,
+   "league": "Eerste Divisie",
+   "season": "2026/2027",
+   "matches": 18,
+   "goals": 13,
+   "xg": null
+  },
+  "1720296": {
+   "total": 0,
+   "league": "Eredivisie",
+   "season": "2026/2027",
+   "matches": 4,
+   "goals": 0,
+   "xg": null
+  },
+  "510399": {
+   "total": 1,
+   "league": "Eredivisie",
+   "season": "2026/2027",
+   "matches": 11,
+   "goals": 0,
+   "xg": "1.20"
+  },
+  "1603365": {
+   "total": 0,
+   "league": "Eredivisie",
+   "season": "2026/2027",
+   "matches": 2,
+   "goals": 0,
+   "xg": null
+  },
+  "1430319": {
+   "total": 0,
+   "league": "Eredivisie",
+   "season": "2026/2027",
+   "matches": 3,
+   "goals": 0,
+   "xg": null
+  },
+  "1232944": {
+   "total": 9,
+   "league": "Eerste Divisie",
+   "season": "2026/2027",
+   "matches": 19,
+   "goals": 9,
+   "xg": null
+  },
+  "1338070": {
+   "total": 0,
+   "league": "Eerste Divisie",
+   "season": "2026/2027",
+   "matches": 15,
+   "goals": 0,
+   "xg": null
+  },
+  "1873039": {
+   "total": null,
+   "league": "Eerste Divisie",
+   "season": "2025/2026",
+   "matches": 4,
+   "goals": 0,
+   "xg": null
+  },
+  "1626900": {
+   "total": 0,
+   "league": "Eerste Divisie",
+   "season": "2026/2027",
+   "matches": 3,
+   "goals": 0,
+   "xg": null
+  },
+  "1677100": {
+   "total": 0,
+   "league": "Eerste Divisie",
+   "season": "2026/2027",
+   "matches": 1,
+   "goals": 0,
+   "xg": null
+  },
+  "1442050": {
+   "total": 5,
+   "league": "Eliteserien",
+   "season": "2026",
+   "matches": 26,
+   "goals": 5,
+   "xg": "3.38"
+  },
+  "1231795": {
+   "total": 1,
+   "league": "Eliteserien",
+   "season": "2026",
+   "matches": 28,
+   "goals": 1,
+   "xg": "2.17"
+  },
+  "1430375": {
+   "total": 3,
+   "league": "Eliteserien",
+   "season": "2026",
+   "matches": 23,
+   "goals": 3,
+   "xg": "3.16"
+  },
+  "1258119": {
+   "total": 6,
+   "league": "Eliteserien",
+   "season": "2026",
+   "matches": 10,
+   "goals": 1,
+   "xg": "0.87"
+  },
+  "1156490": {
+   "total": 3,
+   "league": "Eliteserien",
+   "season": "2026",
+   "matches": 9,
+   "goals": 0,
+   "xg": "0.54"
+  },
+  "1156491": {
+   "total": 1,
+   "league": "Eliteserien",
+   "season": "2026",
+   "matches": 25,
+   "goals": 1,
+   "xg": "1.77"
+  },
+  "737084": {
+   "total": 3,
+   "league": "Eliteserien",
+   "season": "2026",
+   "matches": 26,
+   "goals": 3,
+   "xg": "1.02"
+  },
+  "1199736": {
+   "total": 3,
+   "league": "Eliteserien",
+   "season": "2026",
+   "matches": 17,
+   "goals": 3,
+   "xg": "4.26"
+  },
+  "1612073": {
+   "total": 1,
+   "league": "Eliteserien",
+   "season": "2026",
+   "matches": 12,
+   "goals": 1,
+   "xg": "1.03"
+  },
+  "1294517": {
+   "total": 1,
+   "league": "Eliteserien",
+   "season": "2026",
+   "matches": 16,
+   "goals": 1,
+   "xg": "0.48"
+  },
+  "1351565": {
+   "total": 3,
+   "league": "Superettan",
+   "season": "2026",
+   "matches": 23,
+   "goals": 3,
+   "xg": null
+  },
+  "1196237": {
+   "total": 8,
+   "league": "Eliteserien",
+   "season": "2026",
+   "matches": 11,
+   "goals": 0,
+   "xg": "1.14"
+  },
+  "1059253": {
+   "total": 8,
+   "league": "1. Divisjon",
+   "season": "2026",
+   "matches": 27,
+   "goals": 8,
+   "xg": null
+  },
+  "955891": {
+   "total": 1,
+   "league": "1. Divisjon",
+   "season": "2026",
+   "matches": 29,
+   "goals": 1,
+   "xg": null
+  },
+  "1245539": {
+   "total": 0,
+   "league": "Allsvenskan",
+   "season": "2026",
+   "matches": 16,
+   "goals": 0,
+   "xg": null
+  },
+  "1710568": {
+   "total": 0,
+   "league": "Eliteserien",
+   "season": "2026",
+   "matches": 2,
+   "goals": 0,
+   "xg": null
+  },
+  "1276180": {
+   "total": 4,
+   "league": "Allsvenskan",
+   "season": "2026",
+   "matches": 9,
+   "goals": 4,
+   "xg": null
+  },
+  "948063": {
+   "total": 1,
+   "league": "Eliteserien",
+   "season": "2026",
+   "matches": 15,
+   "goals": 0,
+   "xg": "0.92"
+  },
+  "1245269": {
+   "total": 3,
+   "league": "1. Divisjon",
+   "season": "2026",
+   "matches": 28,
+   "goals": 2,
+   "xg": null
+  },
+  "759821": {
+   "total": 0,
+   "league": "1. Divisjon",
+   "season": "2026",
+   "matches": 5,
+   "goals": 0,
+   "xg": null
+  },
+  "932922": {
+   "total": 0,
+   "league": "1. Divisjon",
+   "season": "2026",
+   "matches": 20,
+   "goals": 0,
+   "xg": null
+  },
+  "534665": {
+   "total": 2,
+   "league": "1. Divisjon",
+   "season": "2026",
+   "matches": 19,
+   "goals": 2,
+   "xg": null
+  },
+  "2097560": {
+   "total": 0,
+   "league": "Eliteserien",
+   "season": "2026",
+   "matches": 5,
+   "goals": 0,
+   "xg": "0.13"
+  },
+  "1735117": {
+   "total": 3,
+   "league": "1. Divisjon",
+   "season": "2026",
+   "matches": 10,
+   "goals": 2,
+   "xg": null
+  },
+  "1067271": {
+   "total": 1,
+   "league": "1. Divisjon",
+   "season": "2026",
+   "matches": 8,
+   "goals": 0,
+   "xg": null
+  },
+  "1338515": {
+   "total": 0,
+   "league": "1. Divisjon",
+   "season": "2026",
+   "matches": 10,
+   "goals": 0,
+   "xg": null
+  },
+  "1414866": {
+   "total": 1,
+   "league": "Championship",
+   "season": "2026/2027",
+   "matches": 3,
+   "goals": 1,
+   "xg": "0.29"
+  },
+  "2388791": {
+   "total": null,
+   "league": "Premier League 2",
+   "season": "2026/2027",
+   "matches": 8,
+   "goals": 0,
+   "xg": null
+  },
+  "1845719": {
+   "total": null,
+   "league": null,
+   "season": null,
+   "matches": null,
+   "goals": null,
+   "xg": null
+  },
+  "1740741": {
+   "total": null,
+   "league": "Isthmian Premier Division",
+   "season": "2026/2027",
+   "matches": 0,
+   "goals": 1,
+   "xg": null
+  },
+  "1819015": {
+   "total": null,
+   "league": "Premier League U18",
+   "season": "2025/2026",
+   "matches": 0,
+   "goals": 7,
+   "xg": null
+  },
+  "1134825": {
+   "total": 13,
+   "league": "Ekstraklasa",
+   "season": "2026/2027",
+   "matches": 16,
+   "goals": 7,
+   "xg": "6.31"
+  },
+  "1184745": {
+   "total": 0,
+   "league": "Ekstraklasa",
+   "season": "2026/2027",
+   "matches": 7,
+   "goals": 0,
+   "xg": "0.31"
+  },
+  "1612523": {
+   "total": 0,
+   "league": "Ekstraklasa",
+   "season": "2026/2027",
+   "matches": 4,
+   "goals": 0,
+   "xg": null
+  },
+  "1624587": {
+   "total": 2,
+   "league": "Ekstraklasa",
+   "season": "2026/2027",
+   "matches": 13,
+   "goals": 0,
+   "xg": "0.58"
+  },
+  "822402": {
+   "total": 4,
+   "league": "Ekstraklasa",
+   "season": "2026/2027",
+   "matches": 14,
+   "goals": 2,
+   "xg": "1.00"
+  },
+  "614169": {
+   "total": 0,
+   "league": "Ekstraklasa",
+   "season": "2026/2027",
+   "matches": 13,
+   "goals": 0,
+   "xg": "0.66"
+  },
+  "957086": {
+   "total": 0,
+   "league": "Ekstraklasa",
+   "season": "2026/2027",
+   "matches": 14,
+   "goals": 0,
+   "xg": "0.96"
+  },
+  "406506": {
+   "total": 1,
+   "league": "Ekstraklasa",
+   "season": "2026/2027",
+   "matches": 4,
+   "goals": 1,
+   "xg": "0.65"
+  },
+  "1504741": {
+   "total": 0,
+   "league": "Ekstraklasa",
+   "season": "2026/2027",
+   "matches": 9,
+   "goals": 0,
+   "xg": "1.31"
+  },
+  "892379": {
+   "total": null,
+   "league": "Ekstraklasa",
+   "season": "2025/2026",
+   "matches": 7,
+   "goals": 0,
+   "xg": null
+  },
+  "836685": {
+   "total": 0,
+   "league": "Ekstraklasa",
+   "season": "2026/2027",
+   "matches": 17,
+   "goals": 0,
+   "xg": "0.20"
+  },
+  "916335": {
+   "total": 0,
+   "league": "Ekstraklasa",
+   "season": "2026/2027",
+   "matches": 4,
+   "goals": 0,
+   "xg": null
+  },
+  "200601": {
+   "total": 8,
+   "league": "Ekstraklasa",
+   "season": "2026/2027",
+   "matches": 11,
+   "goals": 6,
+   "xg": "6.19"
+  },
+  "805743": {
+   "total": 0,
+   "league": "Ekstraklasa",
+   "season": "2026/2027",
+   "matches": 4,
+   "goals": 0,
+   "xg": null
+  },
+  "438572": {
+   "total": 1,
+   "league": "Ekstraklasa",
+   "season": "2026/2027",
+   "matches": 10,
+   "goals": 1,
+   "xg": "0.97"
+  },
+  "320377": {
+   "total": 1,
+   "league": "Ekstraklasa",
+   "season": "2026/2027",
+   "matches": 17,
+   "goals": 1,
+   "xg": "1.36"
+  },
+  "1552907": {
+   "total": 0,
+   "league": "Superettan",
+   "season": "2026",
+   "matches": 14,
+   "goals": 3,
+   "xg": null
+  },
+  "1135006": {
+   "total": 0,
+   "league": "I Liga",
+   "season": "2025/2026",
+   "matches": 0,
+   "goals": 1,
+   "xg": null
+  },
+  "1085674": {
+   "total": 1,
+   "league": "Liga Portugal",
+   "season": "2026/2027",
+   "matches": 16,
+   "goals": 1,
+   "xg": "0.99"
+  },
+  "919848": {
+   "total": 1,
+   "league": "Liga Portugal",
+   "season": "2026/2027",
+   "matches": 10,
+   "goals": 1,
+   "xg": "1.27"
+  },
+  "1388225": {
+   "total": 0,
+   "league": "Liga Portugal",
+   "season": "2026/2027",
+   "matches": 4,
+   "goals": 0,
+   "xg": null
+  },
+  "1072454": {
+   "total": 1,
+   "league": "Liga Portugal",
+   "season": "2026/2027",
+   "matches": 11,
+   "goals": 1,
+   "xg": "0.98"
+  },
+  "1367953": {
+   "total": 0,
+   "league": "Liga Portugal 2",
+   "season": "2025/2026",
+   "matches": 5,
+   "goals": 2,
+   "xg": null
+  },
+  "1845388": {
+   "total": null,
+   "league": null,
+   "season": null,
+   "matches": null,
+   "goals": null,
+   "xg": null
+  },
+  "614170": {
+   "total": 7,
+   "league": "Superliga",
+   "season": "2026/2027",
+   "matches": 12,
+   "goals": 6,
+   "xg": null
+  },
+  "560584": {
+   "total": 1,
+   "league": "Saudi Pro League",
+   "season": "2026/2027",
+   "matches": 9,
+   "goals": 1,
+   "xg": null
+  },
+  "931605": {
+   "total": 8,
+   "league": "Premiership",
+   "season": "2026/2027",
+   "matches": 15,
+   "goals": 6,
+   "xg": "7.67"
+  },
+  "1366935": {
+   "total": 1,
+   "league": "Premiership",
+   "season": "2026/2027",
+   "matches": 16,
+   "goals": 1,
+   "xg": "0.92"
+  },
+  "1184206": {
+   "total": 0,
+   "league": "Premiership",
+   "season": "2026/2027",
+   "matches": 16,
+   "goals": 0,
+   "xg": "0.88"
+  },
+  "1818216": {
+   "total": 1,
+   "league": null,
+   "season": null,
+   "matches": null,
+   "goals": null,
+   "xg": null
+  },
+  "1416594": {
+   "total": 3,
+   "league": "1. Liga",
+   "season": "2026/2027",
+   "matches": 10,
+   "goals": 3,
+   "xg": null
+  },
+  "1340909": {
+   "total": 0,
+   "league": "1. Liga",
+   "season": "2026/2027",
+   "matches": 7,
+   "goals": 0,
+   "xg": null
+  },
+  "1441362": {
+   "total": 3,
+   "league": "1. Liga",
+   "season": "2026/2027",
+   "matches": 16,
+   "goals": 1,
+   "xg": null
+  },
+  "1658825": {
+   "total": 0,
+   "league": "Superettan",
+   "season": "2026",
+   "matches": 10,
+   "goals": 0,
+   "xg": null
+  },
+  "1272740": {
+   "total": 3,
+   "league": "LaLiga",
+   "season": "2026/2027",
+   "matches": 16,
+   "goals": 1,
+   "xg": "1.65"
+  },
+  "1315475": {
+   "total": null,
+   "league": "LaLiga",
+   "season": "2025/2026",
+   "matches": 21,
+   "goals": 1,
+   "xg": "1.42"
+  },
+  "801120": {
+   "total": 1,
+   "league": "LaLiga",
+   "season": "2026/2027",
+   "matches": 7,
+   "goals": 1,
+   "xg": "0.14"
+  },
+  "497662": {
+   "total": 1,
+   "league": "LaLiga",
+   "season": "2026/2027",
+   "matches": 4,
+   "goals": 1,
+   "xg": "0.30"
+  },
+  "855641": {
+   "total": 1,
+   "league": "Primera Federación",
+   "season": "2026/2027",
+   "matches": 17,
+   "goals": 1,
+   "xg": null
+  },
+  "737061": {
+   "total": 2,
+   "league": "Super League",
+   "season": "2026/2027",
+   "matches": 12,
+   "goals": 1,
+   "xg": "2.15"
+  },
+  "1612762": {
+   "total": 5,
+   "league": "Super League",
+   "season": "2026/2027",
+   "matches": 15,
+   "goals": 3,
+   "xg": "1.65"
+  },
+  "1338075": {
+   "total": 1,
+   "league": "Super League",
+   "season": "2026/2027",
+   "matches": 17,
+   "goals": 0,
+   "xg": "0.38"
+  },
+  "1368642": {
+   "total": 0,
+   "league": "Super League",
+   "season": "2026/2027",
+   "matches": 10,
+   "goals": 0,
+   "xg": "0.02"
+  },
+  "919515": {
+   "total": 4,
+   "league": "Super League",
+   "season": "2026/2027",
+   "matches": 12,
+   "goals": 1,
+   "xg": "1.69"
+  },
+  "1104342": {
+   "total": 0,
+   "league": "Super League",
+   "season": "2026/2027",
+   "matches": 12,
+   "goals": 0,
+   "xg": "0.50"
+  },
+  "1284496": {
+   "total": 1,
+   "league": "Süper Lig",
+   "season": "2026/2027",
+   "matches": 14,
+   "goals": 1,
+   "xg": "0.28"
+  },
+  "1505429": {
+   "total": 1,
+   "league": "Süper Lig",
+   "season": "2026/2027",
+   "matches": 14,
+   "goals": 1,
+   "xg": "0.55"
+  },
+  "1380079": {
+   "total": 7,
+   "league": null,
+   "season": null,
+   "matches": null,
+   "goals": null,
+   "xg": null
+  },
+  "883731": {
+   "total": 0,
+   "league": "USL League One",
+   "season": "2026",
+   "matches": 22,
+   "goals": 0,
+   "xg": null
+  },
+  "482204": {
+   "total": 3,
+   "league": "Major League Soccer",
+   "season": "2026",
+   "matches": 31,
+   "goals": 2,
+   "xg": "2.12"
+  },
+  "885504": {
+   "total": 1,
+   "league": "Major League Soccer",
+   "season": "2026",
+   "matches": 29,
+   "goals": 1,
+   "xg": "0.82"
+  },
+  "946703": {
+   "total": 1,
+   "league": "Major League Soccer",
+   "season": "2026",
+   "matches": 34,
+   "goals": 1,
+   "xg": "1.21"
+  },
+  "171980": {
+   "total": 5,
+   "league": "Major League Soccer",
+   "season": "2026",
+   "matches": 31,
+   "goals": 4,
+   "xg": "7.91"
+  },
+  "619365": {
+   "total": 0,
+   "league": "Major League Soccer",
+   "season": "2026",
+   "matches": 29,
+   "goals": 0,
+   "xg": "0.38"
+  },
+  "1351566": {
+   "total": 1,
+   "league": "Championship",
+   "season": "2026/2027",
+   "matches": 24,
+   "goals": 1,
+   "xg": "1.93"
+  }
+ }
+}
