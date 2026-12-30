@@ -1115,7 +1115,7 @@
    "league": "Taca de Portugal"
   },
   "5794019": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-30T19:45:00.000Z",
    "url": "/matches/celtic-vs-dundee-united/39gld2#5794019",
    "home": "Dundee United",
@@ -1123,7 +1123,7 @@
    "league": "Premiership"
   },
   "5794018": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-30T19:45:00.000Z",
    "url": "/matches/aberdeen-vs-motherwell/2sxeh1#5794018",
    "home": "Aberdeen",
@@ -1139,7 +1139,7 @@
    "league": "Premier League"
   },
   "5794021": {
-   "done": false,
+   "done": true,
    "kickoff": "2026-12-30T19:45:00.000Z",
    "url": "/matches/falkirk-vs-kilmarnock/2g086q#5794021",
    "home": "Kilmarnock",
