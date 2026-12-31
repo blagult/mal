@@ -52,31 +52,43 @@ def stat(node, *names):
     return None
 
 
+PEN = ("penalty_goals", "penalties_scored", "penalty goals", "penalties scored", "straffmål")
 XG = ("expected_goals", "expected goals (xg)", "förväntade mål (xg)", "xg")
 
 
 def season_total(data):
-    """Mål i alla klubbturneringar 26/27 (kalenderårsligor: 2026)."""
+    """Mål och matcher i alla klubbturneringar 26/27 (kalenderårsligor: 2026)."""
     senior = (((data.get("careerHistory") or {}).get("careerItems") or {}).get("senior") or {})
     entries = senior.get("seasonEntries") or []
     for season in ("2026/2027", "2026"):
         hits = [e for e in entries if e.get("seasonName") == season]
         if hits:
-            return sum(int(e.get("goals") or 0) for e in hits)
+            apps = [e.get("appearances") for e in hits]
+            played = sum(int(a or 0) for a in apps) if any(a is not None for a in apps) else None
+            return sum(int(e.get("goals") or 0) for e in hits), played
     print(f'  VARNING: säsongens mål saknas för {data.get("name")}')
-    return None
+    return None, None
 
 
 def season_stats(data):
     main = data.get("mainLeague") or {}
     first = data.get("firstSeasonStats") or {}
-    s = {"total": season_total(data), "league": main.get("leagueName"), "season": main.get("season"),
+    total, total_matches = season_total(data)
+    s = {"total": total, "totalMatches": total_matches,
+         "pens": stat(first, *PEN) or stat(main, *PEN), "league": main.get("leagueName"), "season": main.get("season"),
          "matches": stat(main, "matches_uppercase", "matches", "matcher"),
          "goals": stat(main, "goals", "mål"),
          "xg": stat(main, *XG) or stat(first, *XG)}
     if None in (s["matches"], s["goals"], s["xg"]):
         print(f'  VARNING: statistik saknas för {data.get("name")}: {s}')
     return s
+
+
+def is_pen(e):
+    """Straffmål? Letar efter 'penalty' i eventets beskrivning eller skottsituation."""
+    texts = [e.get("goalDescription"), e.get("goalDescriptionKey"), e.get("eventType"),
+             (e.get("shotmapEvent") or {}).get("situation")]
+    return any("penalty" in str(t).lower() for t in texts if t)
 
 
 def daily(players, state, now):
@@ -110,7 +122,8 @@ def live(players, state, goals, now):
     names = {p["id"]: p["name"] for p in players}
     # Mål som sparats utan resultat (äldre versionen) läses om
     for g in goals:
-        if "score" not in g:
+        recent = when(g["date"]) > now - timedelta(days=7)
+        if "score" not in g or ("pen" not in g and recent):
             m = state["matches"].setdefault(g["matchId"], {
                 "url": f'/match/{g["matchId"]}', "kickoff": g["date"], "home": g["home"],
                 "away": g["away"], "league": g["league"]})
@@ -142,7 +155,7 @@ def live(players, state, goals, now):
                           "minute": e.get("time"), "added": e.get("overloadTime"),
                           "date": m["kickoff"], "home": m["home"], "away": m["away"],
                           "score": str(status.get("scoreStr") or "").replace(" - ", "–"),
-                          "xg": stat(stats.get(pid), *XG), "league": m["league"],
+                          "pen": is_pen(e), "xg": stat(stats.get(pid), *XG), "league": m["league"],
                           "country": COUNTRIES.get(code, code),
                           "team": state["players"].get(pid, {}).get("team")})
             if finished:
@@ -166,6 +179,7 @@ def main():
     now = datetime.now(timezone.utc)
     if os.environ.get("MODE") == "daglig":
         daily(players, state, now)
+        state["updated"] = now.isoformat(timespec="minutes")
     else:
         live(players, state, goals, now)
     ids = {p["id"] for p in players}
