@@ -70,6 +70,41 @@ def season_total(data):
     return None, None
 
 
+def toint(v):
+    try:
+        return int(v)
+    except (TypeError, ValueError):
+        return None
+
+
+def profile(data):
+    """Ålder, position, kontraktstid och klubbhistorik. Alla fält är valfria."""
+    birth = data.get("birthDate")
+    birth = birth.get("utcTime") if isinstance(birth, dict) else birth
+    prim = (data.get("positionDescription") or {}).get("primaryPosition") or {}
+    pos = prim.get("label") or prim.get("key")
+    contract = data.get("contractEnd")
+    if isinstance(contract, dict):
+        contract = contract.get("utcTime") or contract.get("date")
+    if not contract:
+        for it in data.get("playerInformation") or []:
+            if isinstance(it, dict) and "contract" in (str(it.get("translationKey", "")) + str(it.get("title", ""))).lower():
+                v = it.get("value")
+                contract = (v.get("fallback") or v.get("key")) if isinstance(v, dict) else v
+                break
+    senior = (((data.get("careerHistory") or {}).get("careerItems") or {}).get("senior") or {})
+    entries = [e for e in (senior.get("teamEntries") or []) if isinstance(e, dict) and e.get("team")]
+    entries.sort(key=lambda e: str(e.get("startDate") or ""), reverse=True)
+    career = [{"team": e["team"], "from": toint(str(e.get("startDate") or "")[:4]),
+               "to": None if e.get("active") else toint(str(e.get("endDate") or "")[:4]),
+               "apps": toint(e.get("appearances")), "goals": toint(e.get("goals"))} for e in entries[:6]]
+    out = {"birth": str(birth)[:10] if birth else None, "pos": pos,
+           "contract": str(contract) if contract else None, "career": career}
+    if not any(out.values()):
+        print(f'  VARNING: ingen profil (ålder/position/kontrakt/klubbar) för {data.get("name")}')
+    return out
+
+
 def season_stats(data):
     main = data.get("mainLeague") or {}
     first = data.get("firstSeasonStats") or {}
@@ -79,6 +114,7 @@ def season_stats(data):
          "matches": stat(main, "matches_uppercase", "matches", "matcher"),
          "goals": stat(main, "goals", "mål"),
          "xg": stat(main, *XG) or stat(first, *XG)}
+    s.update(profile(data))
     if None in (s["matches"], s["goals"], s["xg"]):
         print(f'  VARNING: statistik saknas för {data.get("name")}: {s}')
     return s
