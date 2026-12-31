@@ -1329,6 +1329,30 @@
    "home": "Brighton",
    "away": "Man United",
    "league": "Premier League"
+  },
+  "5967227": {
+   "url": "/match/5967227",
+   "kickoff": "2026-12-27T18:30:00.000Z",
+   "home": "Sampdoria",
+   "away": "Hellas Verona",
+   "league": "Serie B",
+   "done": true
+  },
+  "5795579": {
+   "url": "/match/5795579",
+   "kickoff": "2026-12-26T15:00:00.000Z",
+   "home": "Fulham",
+   "away": "Brighton",
+   "league": "Premier League",
+   "done": true
+  },
+  "5837025": {
+   "url": "/match/5837025",
+   "kickoff": "2026-12-26T15:00:00.000Z",
+   "home": "QPR",
+   "away": "Bristol City",
+   "league": "Championship",
+   "done": true
   }
  },
  "stats": {
@@ -1350,6 +1374,8 @@
   },
   "1168311": {
    "total": 5,
+   "totalMatches": 27,
+   "pens": null,
    "league": "Premier League",
    "season": "2026/2027",
    "matches": 17,
@@ -1469,6 +1495,8 @@
   },
   "1228408": {
    "total": 3,
+   "totalMatches": 17,
+   "pens": null,
    "league": "Championship",
    "season": "2026/2027",
    "matches": 15,
@@ -2389,6 +2417,8 @@
   },
   "1156568": {
    "total": 6,
+   "totalMatches": 19,
+   "pens": "1",
    "league": "Serie B",
    "season": "2026/2027",
    "matches": 17,
@@ -2805,6 +2835,8 @@
   },
   "1414866": {
    "total": 1,
+   "totalMatches": 3,
+   "pens": null,
    "league": "Championship",
    "season": "2026/2027",
    "matches": 3,

@@ -9,6 +9,7 @@
   "home": "West Brom",
   "away": "Preston",
   "score": "0–6",
+  "pen": false,
   "xg": 0.11,
   "league": "Championship",
   "country": "England",
@@ -24,7 +25,8 @@
   "home": "Sampdoria",
   "away": "Hellas Verona",
   "score": "2–3",
-  "xg": 0.32,
+  "pen": false,
+  "xg": 0.35,
   "league": "Serie B",
   "country": "Italien",
   "team": "Hellas Verona"
@@ -39,7 +41,8 @@
   "home": "Fulham",
   "away": "Brighton",
   "score": "0–4",
-  "xg": 0.68,
+  "pen": false,
+  "xg": 0.65,
   "league": "Premier League",
   "country": "England",
   "team": "Brighton & Hove Albion"
@@ -54,7 +57,8 @@
   "home": "QPR",
   "away": "Bristol City",
   "score": "1–1",
-  "xg": 0.2,
+  "pen": false,
+  "xg": 0.29,
   "league": "Championship",
   "country": "England",
   "team": "Queens Park Rangers"
