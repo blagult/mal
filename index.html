@@ -68,6 +68,12 @@ p.msg{margin-top:20px;color:var(--soft)}
 .filters select{flex:1;min-width:0;padding:9px 14px;border-radius:99px;border:1px solid var(--line);background:#0b2040;color:var(--ink);font:600 15px "Josefin Sans",system-ui,sans-serif}
 .pos{color:#7be495}.neg{color:#ff9b9b}
 .stats .note{margin:10px 0 0}
+.card[data-key]{cursor:pointer}
+.facts{display:flex;flex-wrap:wrap;gap:8px;padding-top:14px}
+.hist{list-style:none;padding:0;margin:6px 0 0}
+.hist li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px solid var(--line)}
+.hist small{display:inline;margin-left:8px}
+.hist b{white-space:nowrap}
 footer{display:flex;flex-direction:column;align-items:center;gap:6px;padding:20px 16px calc(24px + env(safe-area-inset-bottom));border-top:1px solid var(--line);color:var(--soft);font-size:14px;text-align:center}
 footer a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:1px}
 </style>
@@ -143,6 +149,22 @@ const isTop5 = l => TOP5.has(norm(l)) && TOP5_COUNTRIES.has(countryOf(l));
 const FM = id => `<a class="fm" href="https://www.fotmob.com/players/${esc(id)}" target="_blank" rel="noopener">FotMob <svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></a>`;
 const XICON = `<svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>`;
 
+const SITE = "https://blagult.github.io/mal/";
+const POS = {"goalkeeper":"Målvakt","keeper":"Målvakt","centre-back":"Mittback","center back":"Mittback","centre back":"Mittback","left-back":"Vänsterback","left back":"Vänsterback","right-back":"Högerback","right back":"Högerback","defensive midfielder":"Defensiv mittfältare","central midfielder":"Central mittfältare","attacking midfielder":"Offensiv mittfältare","left midfielder":"Vänster mittfältare","right midfielder":"Höger mittfältare","left winger":"Vänsterytter","right winger":"Högerytter","striker":"Anfallare","centre forward":"Anfallare","center forward":"Anfallare","forward":"Anfallare","midfielder":"Mittfältare","defender":"Back"};
+const posTxt = p => p ? (POS[norm(p)] || p) : "";
+const ageOf = b => {
+  const d = new Date(b); if (isNaN(d)) return null;
+  const t = new Date(); let a = t.getFullYear() - d.getFullYear();
+  if (t < new Date(t.getFullYear(), d.getMonth(), d.getDate())) a--;
+  return a;
+};
+const contractTxt = c => {
+  if (!c) return "";
+  const d = new Date(c);
+  return isNaN(d) ? String(c) : d.toLocaleDateString("sv-SE", {month: "short", year: "numeric", timeZone: "UTC"});
+};
+const shareLink = text => `<a class="share" href="${esc("https://twitter.com/intent/tweet?text=" + encodeURIComponent(text))}" target="_blank" rel="noopener" aria-label="Dela på X">${XICON}</a>`;
+
 function index() {
   leagueCountry = {}; penCount = {};
   for (const g of goals) {
@@ -167,20 +189,28 @@ function season(id) {
   const cup = t != null && g != null && t >= g ? t - g : null;
   const pm = perMatch(s, "total"), diff = xgDiff(s), pens = pensOf(id);
   const box = (k, v, cls = "") => `<div><dt>${k}</dt><dd class="${cls}">${esc(v)}</dd></div>`;
-  const boxes = [box("Matcher", n(s.matches) ?? "–"), box("Mål liga", g ?? "–"), box("xG", fmt(x))];
-  if (t != null) boxes.push(box("Mål totalt", t));
+  const boxes = [box("Matcher", n(s.matches) ?? "–"), t != null ? box("Mål totalt", t) : box("Mål liga", g ?? "–"), box("xG", fmt(x))];
+  if (t != null) boxes.push(box("Mål liga", g ?? "–"));
   if (cup != null) boxes.push(box("Cup/övrigt", cup));
   if (pm) boxes.push(box("Mål/match", fmt(pm.v)));
   if (diff != null) boxes.push(box("xG-diff", diffTxt(diff), diffCls(diff)));
   if (pens > 0) boxes.push(box("Straff", pens));
   const note = pm ? `Mål/match räknat på ${pm.basis}.` : "";
-  return `<div class="stats"><small>Liga: ${esc([s.league, s.season].filter(Boolean).join(" ") || "okänd")}</small>
-    <dl>${boxes.join("")}</dl>${note ? `<small class="note">${note}</small>` : ""}${FM(id)}</div>`;
+  const age = s.birth ? ageOf(s.birth) : null;
+  const facts = [age != null ? age + " år" : "", posTxt(s.pos), s.contract ? "Kontrakt t.o.m. " + contractTxt(s.contract) : ""].filter(Boolean);
+  const career = Array.isArray(s.career) ? s.career.filter(c => c && c.team) : [];
+  const hist = career.length ? `<small class="note">Klubbar (matcher · mål)</small><ul class="hist">${career.map(c => {
+    const span = c.from ? c.from + "–" + (c.to ?? "") : "";
+    return `<li><span>${esc(c.team)}${span ? `<small>${esc(span)}</small>` : ""}</span><b>${c.apps ?? "–"} · ${c.goals ?? "–"}</b></li>`;
+  }).join("")}</ul>` : "";
+  return `<div class="stats">${facts.length ? `<div class="facts">${facts.map(f => `<span class="pill">${esc(f)}</span>`).join("")}</div>` : ""}
+    <small>Liga: ${esc([s.league, s.season].filter(Boolean).join(" ") || "okänd")}</small>
+    <dl>${boxes.join("")}</dl>${note ? `<small class="note">${note}</small>` : ""}${hist}${FM(id)}</div>`;
 }
 
 function card(key, id, name, club, pills, lines, share = "") {
   const isOpen = open === key;
-  return `<li class="card"><button class="top" data-key="${esc(key)}" aria-expanded="${isOpen}"><h3>${esc(name)}</h3><small class="club">${esc(club || "")}</small><div class="pills">${pills}</div>${lines}</button>${share}${isOpen ? season(id) : ""}</li>`;
+  return `<li class="card" data-key="${esc(key)}"><button class="top" aria-expanded="${isOpen}"><h3>${esc(name)}</h3><small class="club">${esc(club || "")}</small><div class="pills">${pills}</div>${lines}</button>${share}${isOpen ? season(id) : ""}</li>`;
 }
 
 function feed(rows) {
@@ -196,9 +226,8 @@ function feed(rows) {
     const penPill = pens ? `<span class="pill s">${gs.length === 1 ? "Straff" : "inkl. " + pens + " str"}</span>` : "";
     const penTxt = pens ? (gs.length === 1 ? ", straff" : `, inkl. ${pens} str`) : "";
     const league = g.league + (g.country ? " (" + g.country + ")" : "");
-    const text = `⚽ ${g.player} gjorde ${gs.length} mål (${when}${penTxt}) i ${g.home} – ${g.away} ${g.score}. ${league}`;
-    const url = "https://twitter.com/intent/tweet?text=" + encodeURIComponent(text) + "&url=" + encodeURIComponent(location.origin + location.pathname);
-    const share = `<a class="share" href="${esc(url)}" target="_blank" rel="noopener" aria-label="Dela målet på X">${XICON}</a>`;
+    const xgTxt = n(g.xg) != null ? ` med xG på ${fmt(n(g.xg))}` : "";
+    const share = shareLink(`🇸🇪⚽ ${g.player} gjorde ${gs.length} mål (${when}${penTxt})${xgTxt} i ${g.home} – ${g.away} ${g.score}. ${league} ${SITE}`);
     if (d !== last) { html += `${last ? "</ul>" : ""}<h2>${cal}${esc(d)}</h2><ul class="list">`; last = d; }
     html += card(key, g.playerId, g.player, g.team || state.players[g.playerId]?.team,
       `<span class="pill g">${gs.length} mål (${esc(when)})</span>${penPill}<span class="pill g">xG ${fmt(n(g.xg))}</span>`,
@@ -271,7 +300,13 @@ function table() {
     if (pm) parts.push(`${fmt(pm.v)} mål/match`);
     if (diff != null) parts.push(`xG-diff <span class="${diffCls(diff)}">${diffTxt(diff)}</span>`);
     const lines = `<small>${esc(r.league)}${r.country && r.country !== "Övriga" ? " (" + esc(r.country) + ")" : ""}</small>` + (parts.length ? `<small>${parts.join(" · ")}</small>` : "");
-    return card(r.id, r.id, rank + ". " + r.name, state.players[r.id]?.team, pills, lines);
+    const club = state.players[r.id]?.team, st = r.s;
+    const t = n(st.total), tm = n(st.totalMatches), gl = n(st.goals), mt = n(st.matches), x = n(st.xg);
+    const goalsTxt = t != null && tm > 0 ? `${t} mål på ${tm} matcher` : gl != null ? (mt > 0 ? `${gl} mål på ${mt} matcher i ligan` : `${gl} mål i ligan`) : "";
+    const xgPart = x != null ? `${goalsTxt ? ", " : ""}xG ${fmt(x)}${diff != null ? " (" + diffTxt(diff) + ")" : ""} i ligan` : "";
+    const rankPart = !fCountry && !fLeague && metric === "g" ? ` Plats ${rank} på skytteligan bland svenskar utomlands.` : "";
+    const share = shareLink(`🇸🇪⚽ ${r.name}${club ? " (" + club + ")" : ""} säsongen 26/27: ${goalsTxt}${xgPart}.${rankPart} ${SITE}`);
+    return card(r.id, r.id, rank + ". " + r.name, club, pills, lines, share);
   }).join("") + "</ul>";
 }
 
@@ -331,12 +366,15 @@ $("sb").onclick = () => {
   if (!$("box").hidden) $("q").focus();
 };
 out.onclick = e => {
+  if (e.target.closest("a")) return;
   if (e.target.closest("#clear")) { sel = null; render(); return; }
   if (e.target.closest("#older")) { days += 14; render(); return; }
-  const c = e.target.closest(".top[data-key]");
+  const c = e.target.closest(".card[data-key]");
   if (!c) return;
-  open = open === c.dataset.key ? null : c.dataset.key;
+  const key = c.dataset.key;
+  open = open === key ? null : key;
   render();
+  [...out.querySelectorAll(".card[data-key]")].find(el => el.dataset.key === key)?.scrollIntoView({block: "nearest"});
 };
 for (const id of ["latest", "table"]) {
   $(id).onclick = () => {
