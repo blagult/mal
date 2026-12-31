@@ -34,7 +34,8 @@ svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-l
 #sug button{width:100%;text-align:left;background:none;border:0;padding:10px;border-radius:10px;cursor:pointer}
 #sug button:hover,#sug button:focus{background:rgba(255,255,255,.08)}
 small{display:block;color:var(--soft);font-size:14px}
-.sub{display:flex;gap:8px;margin-top:14px}
+.sub{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.grp{display:flex;gap:8px;margin-left:auto}
 .sub button{padding:7px 16px;border:1px solid var(--line);border-radius:99px;background:none;cursor:pointer;font-weight:600}
 .sub button[aria-pressed=true]{background:var(--yellow);border-color:var(--yellow);color:#06142a}
 .chip{display:inline-flex;gap:8px;align-items:center;margin-top:16px;padding:8px 8px 8px 16px;border-radius:99px;background:var(--yellow);color:#06142a;font-weight:700;border:0}
@@ -53,6 +54,7 @@ h3{font:700 23px/1.15 "Josefin Sans",sans-serif;padding-right:44px}
 .fm svg{width:15px;height:15px}
 .pills{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 8px}
 .pill{padding:4px 12px;border-radius:10px;font-weight:600;font-size:15px;background:rgba(255,255,255,.07)}
+.pill.s{font-size:13px;color:var(--soft)}
 .pill.g{background:rgba(254,204,2,.14);border:1px solid rgba(254,204,2,.5);color:var(--yellow)}
 .stats{padding:0 16px 16px;border-top:1px solid var(--line)}
 .stats small{margin:12px 0 10px}
@@ -62,6 +64,12 @@ dt{color:var(--soft);font-size:14px}
 dd{font:700 28px "Josefin Sans",sans-serif}
 .more{display:block;margin:22px auto 0;padding:12px 26px;border-radius:99px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-weight:600}
 p.msg{margin-top:20px;color:var(--soft)}
+.filters{display:flex;gap:8px;margin-top:12px}
+.filters select{flex:1;min-width:0;padding:9px 14px;border-radius:99px;border:1px solid var(--line);background:#0b2040;color:var(--ink);font:600 15px "Josefin Sans",system-ui,sans-serif}
+.pos{color:#7be495}.neg{color:#ff9b9b}
+.stats .note{margin:10px 0 0}
+footer{display:flex;flex-direction:column;align-items:center;gap:6px;padding:20px 16px calc(24px + env(safe-area-inset-bottom));border-top:1px solid var(--line);color:var(--soft);font-size:14px;text-align:center}
+footer a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:1px}
 </style>
 </head>
 <body>
@@ -86,30 +94,88 @@ p.msg{margin-top:20px;color:var(--soft)}
   <div class="sub" id="sub" hidden>
     <button id="g" aria-pressed="true">Mål</button>
     <button id="x" aria-pressed="false">xG</button>
+    <span class="grp" id="scope"><button id="st" aria-pressed="true">Totalt</button><button id="sl" aria-pressed="false">Endast liga</button></span>
+  </div>
+  <div class="filters" id="filters" hidden>
+    <select id="fc" aria-label="Filtrera på land"><option value="">Alla länder</option></select>
+    <select id="fl" aria-label="Filtrera på liga"><option value="">Alla ligor</option></select>
   </div>
   <div id="out" aria-live="polite"><p class="msg">Hämtar mål…</p></div>
 </main>
+<footer id="foot"></footer>
 <script>
-let goals = null, state = {players: {}, stats: {}}, roster = [];
-let view = "latest", metric = "g", open = null, sel = null, days = 14;
+/* ===== Inställningar ===== */
+const SISTER = {name: "Svenska Målvakter", url: "https://blagult.github.io/malvakter/"};
+
+/* Förväntade JSON-fält (alla nya fält är valfria):
+   goals.json  : matchId, playerId, player, minute, added, date, home, away, score, xg, league, country, team, pen (straff, bool)
+   state.json  : updated (ISO, sätts av daglig körning), players{id:{team}}, stats{id:{league, season, matches, goals, xg,
+                 total (mål alla tävlingar), totalMatches (matcher alla tävlingar), pens (straffmål)}}
+   players.json: [{id, name}] */
+
+let goals = null, state = {players: {}, stats: {}}, roster = [], lastMod = null;
+let view = "latest", metric = "g", scope = "total", fCountry = "", fLeague = "", open = null, sel = null, days = 14;
+let penCount = {}, leagueCountry = {}, filterSig = "";
 const $ = id => document.getElementById(id);
 const out = $("out");
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const norm = s => String(s).normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+const n = v => v == null || v === "" || isNaN(v) ? null : Number(v);
+const fmt = v => v == null ? "–" : Number(v).toFixed(2).replace(".", ",");
+const diffTxt = d => (d > 0.049 ? "+" : d < -0.049 ? "-" : "") + Math.abs(d).toFixed(1).replace(".", ",");
+const diffCls = d => d > 0.049 ? "pos" : d < -0.049 ? "neg" : "";
 const day = d => new Date(d).toLocaleDateString("sv-SE", {weekday:"long", day:"numeric", month:"long", timeZone:"Europe/Stockholm"});
-const num = v => v == null || v === "" || isNaN(v) ? "–" : Number(v).toFixed(2).replace(".", ",");
 const list = a => a.length > 1 ? a.slice(0, -1).join(", ") + " och " + a.at(-1) : a[0];
 const minute = g => g.minute ? g.minute + (g.added ? "+" + g.added : "") + "’" : "?";
 const cal = `<svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>`;
 
+/* Land per liga: hämtas främst från målraderna, annars från denna lista */
+const STATIC_COUNTRY = {"premier league":"England","championship":"England","league one":"England","league two":"England",
+  "laliga":"Spanien","la liga":"Spanien","laliga2":"Spanien","serie a":"Italien","serie b":"Italien","bundesliga":"Tyskland",
+  "2. bundesliga":"Tyskland","ligue 1":"Frankrike","ligue 2":"Frankrike","eredivisie":"Nederländerna","eerste divisie":"Nederländerna",
+  "first division a":"Belgien","first division b":"Belgien","eliteserien":"Norge","superligaen":"Danmark","veikkausliiga":"Finland",
+  "besta deild":"Island","premiership":"Skottland","mls":"USA","ekstraklasa":"Polen"};
+const TOP5 = new Set(["premier league","laliga","la liga","serie a","bundesliga","ligue 1"]);
+const TOP5_COUNTRIES = new Set(["England","Spanien","Italien","Tyskland","Frankrike"]);
+const countryOf = l => leagueCountry[l] || STATIC_COUNTRY[norm(l)] || "Övriga";
+const isTop5 = l => TOP5.has(norm(l)) && TOP5_COUNTRIES.has(countryOf(l));
+
 const FM = id => `<a class="fm" href="https://www.fotmob.com/players/${esc(id)}" target="_blank" rel="noopener">FotMob <svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></a>`;
 const XICON = `<svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>`;
+
+function index() {
+  leagueCountry = {}; penCount = {};
+  for (const g of goals) {
+    if (g.league && g.country) leagueCountry[g.league] = g.country;
+    if (g.pen) penCount[g.playerId] = (penCount[g.playerId] || 0) + 1;
+  }
+}
+const pensOf = id => n(state.stats[id]?.pens) ?? penCount[id] ?? 0;
+
+function perMatch(s, sc) {
+  const t = n(s.total), tm = n(s.totalMatches), g = n(s.goals), m = n(s.matches);
+  if (sc === "total" && t != null && tm > 0) return {v: t / tm, basis: "alla tävlingar"};
+  if (g != null && m > 0) return {v: g / m, basis: "ligan"};
+  return null;
+}
+const xgDiff = s => { const g = n(s.goals), x = n(s.xg); return g != null && x != null ? g - x : null; };
 
 function season(id) {
   const s = state.stats[id];
   if (!s) return `<div class="stats"><small>Ingen säsongsstatistik ännu.</small>${FM(id)}</div>`;
-  return `<div class="stats"><small>${esc([s.league, s.season].filter(Boolean).join(" "))} (endast ligan)</small>
-    <dl><div><dt>Matcher</dt><dd>${esc(s.matches ?? "–")}</dd></div><div><dt>Mål</dt><dd>${esc(s.goals ?? "–")}</dd></div><div><dt>xG</dt><dd>${num(s.xg)}</dd></div></dl>${FM(id)}</div>`;
+  const g = n(s.goals), t = n(s.total), x = n(s.xg);
+  const cup = t != null && g != null && t >= g ? t - g : null;
+  const pm = perMatch(s, "total"), diff = xgDiff(s), pens = pensOf(id);
+  const box = (k, v, cls = "") => `<div><dt>${k}</dt><dd class="${cls}">${esc(v)}</dd></div>`;
+  const boxes = [box("Matcher", n(s.matches) ?? "–"), box("Mål liga", g ?? "–"), box("xG", fmt(x))];
+  if (t != null) boxes.push(box("Mål totalt", t));
+  if (cup != null) boxes.push(box("Cup/övrigt", cup));
+  if (pm) boxes.push(box("Mål/match", fmt(pm.v)));
+  if (diff != null) boxes.push(box("xG-diff", diffTxt(diff), diffCls(diff)));
+  if (pens > 0) boxes.push(box("Straff", pens));
+  const note = pm ? `Mål/match räknat på ${pm.basis}.` : "";
+  return `<div class="stats"><small>Liga: ${esc([s.league, s.season].filter(Boolean).join(" ") || "okänd")}</small>
+    <dl>${boxes.join("")}</dl>${note ? `<small class="note">${note}</small>` : ""}${FM(id)}</div>`;
 }
 
 function card(key, id, name, club, pills, lines, share = "") {
@@ -126,13 +192,16 @@ function feed(rows) {
     gs.sort((a, b) => (a.minute || 0) - (b.minute || 0) || (a.added || 0) - (b.added || 0));
     const g = gs[0], d = day(g.date);
     const when = list(gs.map(minute));
+    const pens = gs.filter(x => x.pen).length;
+    const penPill = pens ? `<span class="pill s">${gs.length === 1 ? "Straff" : "inkl. " + pens + " str"}</span>` : "";
+    const penTxt = pens ? (gs.length === 1 ? ", straff" : `, inkl. ${pens} str`) : "";
     const league = g.league + (g.country ? " (" + g.country + ")" : "");
-    const text = `⚽ ${g.player} gjorde ${gs.length} mål (${when}) i ${g.home} – ${g.away} ${g.score}. ${league}`;
+    const text = `⚽ ${g.player} gjorde ${gs.length} mål (${when}${penTxt}) i ${g.home} – ${g.away} ${g.score}. ${league}`;
     const url = "https://twitter.com/intent/tweet?text=" + encodeURIComponent(text) + "&url=" + encodeURIComponent(location.origin + location.pathname);
     const share = `<a class="share" href="${esc(url)}" target="_blank" rel="noopener" aria-label="Dela målet på X">${XICON}</a>`;
     if (d !== last) { html += `${last ? "</ul>" : ""}<h2>${cal}${esc(d)}</h2><ul class="list">`; last = d; }
     html += card(key, g.playerId, g.player, g.team || state.players[g.playerId]?.team,
-      `<span class="pill g">${gs.length} mål (${esc(when)})</span><span class="pill g">xG ${num(g.xg)}</span>`,
+      `<span class="pill g">${gs.length} mål (${esc(when)})</span>${penPill}<span class="pill g">xG ${fmt(n(g.xg))}</span>`,
       `<div>${esc(g.home)} – ${esc(g.away)} ${esc(g.score)}</div><small>${esc(league)}</small>`, share);
   }
   return html + (last ? "</ul>" : "");
@@ -152,23 +221,73 @@ function playerView() {
     + (rows.length ? feed(rows) : `<p class="msg">Inga mål insamlade ännu.</p>`);
 }
 
+/* ===== Skytteligan ===== */
+function boardRows() {
+  return roster.map(p => {
+    const s = state.stats[p.id] || {}, league = s.league || "";
+    return {...p, s, league, country: league ? countryOf(league) : ""};
+  });
+}
+
+function fillFilters(all) {
+  const by = (a, b) => a.localeCompare(b, "sv");
+  const countries = [...new Set(all.filter(r => r.league).map(r => r.country))].sort(by);
+  const leagues = [...new Set(all.filter(r => r.league && (!fCountry || r.country === fCountry)).map(r => r.league))].sort(by);
+  if (fLeague && fLeague !== "top5" && !leagues.includes(fLeague)) fLeague = "";
+  const sig = countries.join("|") + "#" + leagues.join("|");
+  if (sig !== filterSig) {
+    const opt = (v, t) => `<option value="${esc(v)}">${esc(t)}</option>`;
+    $("fc").innerHTML = opt("", "Alla länder") + countries.map(c => opt(c, c)).join("");
+    $("fl").innerHTML = opt("", "Alla ligor") + opt("top5", "Topp 5-ligorna") + leagues.map(l => opt(l, l)).join("");
+    filterSig = sig;
+  }
+  $("fc").value = fCountry; $("fl").value = fLeague;
+}
+
 function table() {
-  const field = metric === "g" ? "total" : "xg";
-  const top = roster.map(p => ({...p, v: Number(state.stats[p.id]?.[field] ?? NaN)}))
-    .filter(p => p.v > 0)
-    .sort((a, b) => b.v - a.v || a.name.localeCompare(b.name, "sv"));
-  const note = metric === "g" ? "Mål i klubblaget, säsongen 26/27" : "xG i ligan, säsongen 26/27";
-  if (!top.length) return `<p class="msg">Ingen statistik ännu. Kör workflowet med daglig.</p>`;
+  const all = boardRows();
+  fillFilters(all);
+  const rows = all.filter(r => {
+    if (fCountry && r.country !== fCountry) return false;
+    if (fLeague === "top5") return r.league && isTop5(r.league);
+    return !fLeague || r.league === fLeague;
+  }).map(r => {
+    const g = n(r.s.goals), t = n(r.s.total), x = n(r.s.xg);
+    if (metric === "x") return {...r, v: x};
+    return scope === "total" && t != null ? {...r, v: t, label: "totalt"} : {...r, v: g, label: "i ligan"};
+  }).filter(r => r.v > 0).sort((a, b) => b.v - a.v || a.name.localeCompare(b.name, "sv"));
+
+  const what = metric === "x" ? "xG i ligan" : scope === "total" ? "Mål i alla tävlingar" : "Mål i ligan";
+  if (!rows.length) return `<h2>${what}, säsongen 26/27</h2><p class="msg">${all.some(r => r.league) ? "Inga spelare matchar filtret." : "Ingen statistik ännu. Kör workflowet med daglig."}</p>`;
   let rank = 0;
-  return `<h2>${esc(note)}</h2><ul class="list">` + top.map((p, i) => {
-    if (!i || p.v !== top[i - 1].v) rank = i + 1;
-    const value = metric === "g" ? p.v + " mål" : "xG " + num(p.v);
-    return card(p.id, p.id, rank + ". " + p.name, state.players[p.id]?.team, `<span class="pill g">${value}</span>`, "");
+  return `<h2>${what}, säsongen 26/27 · ${rows.length} spelare</h2><ul class="list">` + rows.map((r, i) => {
+    if (!i || r.v !== rows[i - 1].v) rank = i + 1;
+    const pens = pensOf(r.id);
+    const pills = metric === "x"
+      ? `<span class="pill g">xG ${fmt(r.v)}</span>`
+      : `<span class="pill g">${r.v} mål ${r.label}</span>${pens > 0 ? `<span class="pill s">inkl. ${pens} str</span>` : ""}`;
+    const pm = perMatch(r.s, metric === "g" ? scope : "league"), diff = xgDiff(r.s);
+    const parts = [];
+    if (pm) parts.push(`${fmt(pm.v)} mål/match`);
+    if (diff != null) parts.push(`xG-diff <span class="${diffCls(diff)}">${diffTxt(diff)}</span>`);
+    const lines = `<small>${esc(r.league)}${r.country && r.country !== "Övriga" ? " (" + esc(r.country) + ")" : ""}</small>` + (parts.length ? `<small>${parts.join(" · ")}</small>` : "");
+    return card(r.id, r.id, rank + ". " + r.name, state.players[r.id]?.team, pills, lines);
   }).join("") + "</ul>";
 }
 
+/* ===== Sidfot ===== */
+function foot() {
+  const times = [state.updated, lastMod].map(t => t ? new Date(t).getTime() : NaN).filter(t => !isNaN(t));
+  const when = times.length ? new Date(Math.max(...times)).toLocaleString("sv-SE", {day:"numeric", month:"short", hour:"2-digit", minute:"2-digit", timeZone:"Europe/Stockholm"}) : "";
+  $("foot").innerHTML = `<a href="${esc(SISTER.url)}" target="_blank" rel="noopener">${esc(SISTER.name)} →</a>` + (when ? `<span>Senast uppdaterad ${esc(when)}</span>` : "");
+}
+
 function render() {
-  $("sub").hidden = view !== "table" || !!sel;
+  const tbl = view === "table" && !sel;
+  $("sub").hidden = !tbl;
+  $("scope").hidden = metric === "x";
+  $("filters").hidden = !tbl;
+  foot();
   if (!goals) return;
   out.innerHTML = sel ? playerView() : view === "latest" ? latest() : table();
 }
@@ -176,6 +295,7 @@ function render() {
 async function json(file) {
   const r = await fetch(file + "?t=" + Date.now());
   if (!r.ok) throw new Error(r.status);
+  if (file === "goals.json") lastMod = r.headers.get("last-modified");
   return r.json();
 }
 
@@ -183,8 +303,9 @@ async function load() {
   try {
     goals = await json("goals.json");
     state = await json("state.json").catch(() => state);
-    state.stats ??= {};
+    state.stats ??= {}; state.players ??= {};
     roster = await json("players.json").catch(() => roster);
+    index();
     render();
   } catch (e) {
     if (!goals) out.innerHTML = `<p class="msg">Kunde inte läsa goals.json.</p>`;
@@ -224,13 +345,17 @@ for (const id of ["latest", "table"]) {
     render();
   };
 }
-for (const id of ["g", "x"]) {
-  $(id).onclick = () => {
-    metric = id; open = null;
-    for (const b of [$("g"), $("x")]) b.setAttribute("aria-pressed", b.id === id);
+const pair = (ids, set) => {
+  for (const id of ids) $(id).onclick = () => {
+    set(id); open = null;
+    for (const b of ids) $(b).setAttribute("aria-pressed", b === id);
     render();
   };
-}
+};
+pair(["g", "x"], id => metric = id);
+pair(["st", "sl"], id => scope = id === "st" ? "total" : "league");
+$("fc").onchange = e => { fCountry = e.target.value; open = null; render(); };
+$("fl").onchange = e => { fLeague = e.target.value; open = null; render(); };
 $("home").onclick = e => {
   e.preventDefault();
   view = "latest"; sel = null; open = null; days = 14;
