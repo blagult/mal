@@ -4,6 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Svenska Målskyttar</title>
+<meta name="theme-color" content="#06172d">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Målskyttar">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#06142a;--card:rgba(255,255,255,.045);--line:rgba(255,255,255,.1);--ink:#f2f6fc;--soft:#9db0ca;--yellow:#fecc02;color-scheme:dark}
@@ -144,6 +152,8 @@ const STATIC_COUNTRY = {"premier league":"England","championship":"England","lea
 const TOP5 = new Set(["premier league","laliga","la liga","serie a","bundesliga","ligue 1"]);
 const TOP5_COUNTRIES = new Set(["England","Spanien","Italien","Tyskland","Frankrike"]);
 const countryOf = l => leagueCountry[l] || STATIC_COUNTRY[norm(l)] || "Övriga";
+const OTHER_COUNTRIES = new Set(["Cypern", "Saudiarabien", "Skottland"]);
+const groupOf = c => !c || OTHER_COUNTRIES.has(c) ? "Övriga" : c;
 const isTop5 = l => TOP5.has(norm(l)) && TOP5_COUNTRIES.has(countryOf(l));
 
 const FM = id => `<a class="fm" href="https://www.fotmob.com/players/${esc(id)}" target="_blank" rel="noopener">FotMob <svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></a>`;
@@ -254,14 +264,14 @@ function playerView() {
 function boardRows() {
   return roster.map(p => {
     const s = state.stats[p.id] || {}, league = s.league || "";
-    return {...p, s, league, country: league ? countryOf(league) : ""};
+    return {...p, s, league, country: league ? countryOf(league) : "", group: league ? groupOf(countryOf(league)) : ""};
   });
 }
 
 function fillFilters(all) {
   const by = (a, b) => a.localeCompare(b, "sv");
-  const countries = [...new Set(all.filter(r => r.league).map(r => r.country))].sort(by);
-  const leagues = [...new Set(all.filter(r => r.league && (!fCountry || r.country === fCountry)).map(r => r.league))].sort(by);
+  const countries = [...new Set(all.filter(r => r.league).map(r => r.group))].sort(by);
+  const leagues = [...new Set(all.filter(r => r.league && (!fCountry || r.group === fCountry)).map(r => r.league))].sort(by);
   if (fLeague && fLeague !== "top5" && !leagues.includes(fLeague)) fLeague = "";
   const sig = countries.join("|") + "#" + leagues.join("|");
   if (sig !== filterSig) {
@@ -277,7 +287,7 @@ function table() {
   const all = boardRows();
   fillFilters(all);
   const rows = all.filter(r => {
-    if (fCountry && r.country !== fCountry) return false;
+    if (fCountry && r.group !== fCountry) return false;
     if (fLeague === "top5") return r.league && isTop5(r.league);
     return !fLeague || r.league === fLeague;
   }).map(r => {
@@ -401,6 +411,7 @@ $("home").onclick = e => {
   $("box").hidden = true; $("q").value = ""; $("sug").innerHTML = "";
   render(); scrollTo({top: 0, behavior: "smooth"});
 };
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
 load();
 setInterval(load, 120000);
 </script>
