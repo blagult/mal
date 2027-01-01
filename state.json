@@ -11366,7 +11366,7 @@
   },
   "1072454": {
    "total": 1,
-   "totalMatches": 12,
+   "totalMatches": 13,
    "pens": null,
    "league": "Liga Portugal",
    "season": "2026/2027",
@@ -11529,8 +11529,8 @@
    ]
   },
   "560584": {
-   "total": 1,
-   "totalMatches": 11,
+   "total": 2,
+   "totalMatches": 12,
    "pens": null,
    "league": "Saudi Pro League",
    "season": "2026/2027",
@@ -11545,8 +11545,8 @@
      "team": "Al-Ettifaq",
      "from": 2026,
      "to": null,
-     "apps": 9,
-     "goals": 1
+     "apps": 10,
+     "goals": 2
     },
     {
      "team": "FC København",
@@ -13057,5 +13057,5 @@
    ]
   }
  },
- "updated": "2026-12-31T20:58+00:00"
+ "updated": "2027-01-01T05:32+00:00"
 }
