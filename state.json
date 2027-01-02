@@ -409,8 +409,8 @@
    "teamId": 8473
   },
   "1611427": {
-   "team": "IFK Mariehamn",
-   "teamId": 6634
+   "team": "Elfsborg",
+   "teamId": 8014
   },
   "1667734": {
    "team": "SJK",
@@ -421,8 +421,8 @@
    "teamId": 6634
   },
   "1353420": {
-   "team": "IFK Mariehamn",
-   "teamId": 6634
+   "team": "Brommapojkarna",
+   "teamId": 8501
   },
   "1352608": {
    "team": "VPS",
@@ -673,8 +673,8 @@
    "teamId": 8476
   },
   "1351565": {
-   "team": "Östers IF",
-   "teamId": 8641
+   "team": "Bodø/Glimt",
+   "teamId": 8402
   },
   "1196237": {
    "team": "Lillestrøm",
@@ -689,16 +689,16 @@
    "teamId": 4722
   },
   "1245539": {
-   "team": "Degerfors",
-   "teamId": 6544
+   "team": "Sandefjord",
+   "teamId": 8609
   },
   "1710568": {
    "team": "Fredrikstad",
    "teamId": 8417
   },
   "1276180": {
-   "team": "Örgryte",
-   "teamId": 10002
+   "team": "Tromsø",
+   "teamId": 8608
   },
   "948063": {
    "team": "Aalesund",
@@ -729,8 +729,8 @@
    "teamId": 8179
   },
   "1067271": {
-   "team": "Moss",
-   "teamId": 8405
+   "team": "Hamarkameratene",
+   "teamId": 8448
   },
   "1338515": {
    "team": "Strømmen",
@@ -975,81 +975,33 @@
   "1351566": {
    "team": "Swansea City",
    "teamId": 10003
+  },
+  "1035047": {
+   "team": "Halmstads BK",
+   "teamId": 8310
+  },
+  "1352492": {
+   "team": "Sparta Rotterdam",
+   "teamId": 8614
+  },
+  "1191937": {
+   "team": "IK Oddevold",
+   "teamId": 6160
+  },
+  "1136003": {
+   "team": "Frosinone",
+   "teamId": 9891
+  },
+  "1034996": {
+   "team": "Luzern",
+   "teamId": 10199
+  },
+  "974493": {
+   "team": "Apollon Limassol",
+   "teamId": 8003
   }
  },
  "matches": {
-  "5887724": {
-   "done": true,
-   "kickoff": "2026-12-29T20:45:00.000Z",
-   "url": "/matches/sporting-cp-vs-benfica/35o6xq#5887724",
-   "home": "Benfica",
-   "away": "Sporting CP",
-   "league": "Liga Portugal"
-  },
-  "5837344": {
-   "done": true,
-   "kickoff": "2026-12-29T19:45:00.000Z",
-   "url": "/matches/leicester-city-vs-leyton-orient/29izjt#5837344",
-   "home": "Leyton Orient",
-   "away": "Leicester",
-   "league": "League One"
-  },
-  "5837040": {
-   "done": true,
-   "kickoff": "2026-12-29T19:45:00.000Z",
-   "url": "/matches/preston-north-end-vs-west-bromwich-albion/2er2a4#5837040",
-   "home": "West Brom",
-   "away": "Preston",
-   "league": "Championship"
-  },
-  "5837031": {
-   "done": true,
-   "kickoff": "2026-12-29T19:45:00.000Z",
-   "url": "/matches/bristol-city-vs-stoke-city/2v8bgu#5837031",
-   "home": "Bristol City",
-   "away": "Stoke",
-   "league": "Championship"
-  },
-  "5837032": {
-   "done": true,
-   "kickoff": "2026-12-29T19:45:00.000Z",
-   "url": "/matches/burnley-vs-lincoln-city/2a8xsp#5837032",
-   "home": "Burnley",
-   "away": "Lincoln",
-   "league": "Championship"
-  },
-  "5795590": {
-   "done": true,
-   "kickoff": "2026-12-29T19:30:00.000Z",
-   "url": "/matches/leeds-united-vs-hull-city/2fd1z6#5795590",
-   "home": "Hull",
-   "away": "Leeds",
-   "league": "Premier League"
-  },
-  "5837038": {
-   "done": true,
-   "kickoff": "2026-12-29T19:45:00.000Z",
-   "url": "/matches/swansea-city-vs-queens-park-rangers/3d6h1w#5837038",
-   "home": "Swansea",
-   "away": "QPR",
-   "league": "Championship"
-  },
-  "5795594": {
-   "done": true,
-   "kickoff": "2026-12-29T19:30:00.000Z",
-   "url": "/matches/tottenham-hotspur-vs-brighton-hove-albion/2x42vj#5795594",
-   "home": "Tottenham",
-   "away": "Brighton",
-   "league": "Premier League"
-  },
-  "5837033": {
-   "done": true,
-   "kickoff": "2026-12-29T19:45:00.000Z",
-   "url": "/matches/sheffield-united-vs-derby-county/2xizwz#5837033",
-   "home": "Derby",
-   "away": "Sheff Utd",
-   "league": "Championship"
-  },
   "5795585": {
    "done": true,
    "kickoff": "2026-12-30T20:15:00.000Z",
@@ -1433,6 +1385,14 @@
    "home": "Parma",
    "away": "Napoli",
    "league": "Serie A"
+  },
+  "5749800": {
+   "done": false,
+   "kickoff": "2027-01-02T17:00:00.000Z",
+   "url": "/matches/roma-vs-frosinone/2uqt4s#5749800",
+   "home": "Roma",
+   "away": "Frosinone",
+   "league": "Serie A"
   }
  },
  "stats": {
@@ -1674,11 +1634,11 @@
   },
   "744494": {
    "total": 0,
-   "totalMatches": 15,
+   "totalMatches": 16,
    "pens": null,
    "league": "Premier League",
    "season": "2026/2027",
-   "matches": 14,
+   "matches": 15,
    "goals": 0,
    "xg": "0.30",
    "birth": "1999-04-29",
@@ -1760,11 +1720,11 @@
   },
   "546252": {
    "total": 0,
-   "totalMatches": 25,
+   "totalMatches": 26,
    "pens": null,
    "league": "Championship",
    "season": "2026/2027",
-   "matches": 24,
+   "matches": 25,
    "goals": null,
    "xg": null,
    "birth": "1998-09-14",
@@ -1775,7 +1735,7 @@
      "team": "Stoke City",
      "from": 2024,
      "to": null,
-     "apps": 99,
+     "apps": 100,
      "goals": 0
     },
     {
@@ -2074,13 +2034,13 @@
   },
   "1231794": {
    "total": 0,
-   "totalMatches": 10,
+   "totalMatches": 11,
    "pens": null,
    "league": "Championship",
    "season": "2026/2027",
-   "matches": 10,
+   "matches": 11,
    "goals": 0,
-   "xg": "0.35",
+   "xg": "0.45",
    "birth": "2002-07-19",
    "pos": "Center Back",
    "contract": "2029-06-30T00:00:00.000Z",
@@ -2089,7 +2049,7 @@
      "team": "Bristol City",
      "from": 2026,
      "to": null,
-     "apps": 26,
+     "apps": 27,
      "goals": 1
     },
     {
@@ -2188,11 +2148,11 @@
   },
   "1014602": {
    "total": 0,
-   "totalMatches": 21,
+   "totalMatches": 22,
    "pens": null,
    "league": "Championship",
    "season": "2026/2027",
-   "matches": 20,
+   "matches": 21,
    "goals": null,
    "xg": null,
    "birth": "1998-07-11",
@@ -2203,7 +2163,7 @@
      "team": "Derby County",
      "from": 2024,
      "to": null,
-     "apps": 96,
+     "apps": 97,
      "goals": 0
     },
     {
@@ -2231,13 +2191,13 @@
   },
   "1228408": {
    "total": 3,
-   "totalMatches": 17,
+   "totalMatches": 18,
    "pens": null,
    "league": "Championship",
    "season": "2026/2027",
-   "matches": 15,
+   "matches": 16,
    "goals": 2,
-   "xg": "2.70",
+   "xg": "2.72",
    "birth": "2003-06-08",
    "pos": "Striker",
    "contract": "2029-06-30T00:00:00.000Z",
@@ -2253,7 +2213,7 @@
      "team": "Preston North End",
      "from": 2026,
      "to": null,
-     "apps": 17,
+     "apps": 18,
      "goals": 3
     },
     {
@@ -3619,7 +3579,7 @@
    "xg": null,
    "birth": "2003-06-28",
    "pos": "Left Back",
-   "contract": "2026-12-31T00:00:00.000Z",
+   "contract": null,
    "career": [
     {
      "team": "NSÍ Runavík",
@@ -5973,7 +5933,7 @@
    "xg": null,
    "birth": "1999-03-22",
    "pos": "Central Midfielder",
-   "contract": "2026-12-31T00:00:00.000Z",
+   "contract": null,
    "career": [
     {
      "team": "IFK Mariehamn",
@@ -6009,7 +5969,7 @@
    "xg": null,
    "birth": "1996-04-29",
    "pos": "Striker",
-   "contract": "2026-12-31T00:00:00.000Z",
+   "contract": null,
    "career": [
     {
      "team": "KuPS",
@@ -6173,14 +6133,14 @@
    "total": 2,
    "totalMatches": 10,
    "pens": null,
-   "league": "Veikkausliiga",
+   "league": "Allsvenskan",
    "season": "2026",
-   "matches": 9,
-   "goals": 2,
+   "matches": 1,
+   "goals": 0,
    "xg": null,
    "birth": "2005-04-10",
    "pos": "Right Back",
-   "contract": "2027-12-31T00:00:00.000Z",
+   "contract": null,
    "career": [
     {
      "team": "Elfsborg",
@@ -6287,7 +6247,7 @@
    "xg": null,
    "birth": "1999-09-05",
    "pos": "Striker",
-   "contract": "2026-12-31T00:00:00.000Z",
+   "contract": null,
    "career": [
     {
      "team": "IFK Mariehamn",
@@ -6344,7 +6304,7 @@
    "xg": null,
    "birth": "2005-04-12",
    "pos": "Left Winger",
-   "contract": "2028-12-31T00:00:00.000Z",
+   "contract": null,
    "career": [
     {
      "team": "Brommapojkarna",
@@ -6630,7 +6590,7 @@
    "xg": null,
    "birth": "1992-01-18",
    "pos": "Center Back",
-   "contract": "2026-12-31T00:00:00.000Z",
+   "contract": null,
    "career": [
     {
      "team": "Víkingur Reykjavík",
@@ -6858,7 +6818,7 @@
    "xg": null,
    "birth": "1997-02-01",
    "pos": "Attacking Midfielder",
-   "contract": "2026-12-31T00:00:00.000Z",
+   "contract": null,
    "career": [
     {
      "team": "Valur",
@@ -6972,7 +6932,7 @@
    "xg": null,
    "birth": "1999-05-12",
    "pos": "Center Back",
-   "contract": "2026-12-31T00:00:00.000Z",
+   "contract": null,
    "career": [
     {
      "team": "ÍBV Vestmannaeyjar",
@@ -7123,7 +7083,7 @@
    "xg": null,
    "birth": "1992-10-19",
    "pos": "Left Back",
-   "contract": "2026-12-31T00:00:00.000Z",
+   "contract": null,
    "career": [
     {
      "team": "ÍA Akranes",
@@ -9554,14 +9514,14 @@
    "total": 0,
    "totalMatches": 1,
    "pens": null,
-   "league": "Allsvenskan",
+   "league": "Eliteserien",
    "season": "2026",
-   "matches": 16,
+   "matches": 9,
    "goals": 0,
    "xg": null,
    "birth": "2001-04-03",
    "pos": "Striker",
-   "contract": null,
+   "contract": "2027-12-31T00:00:00.000Z",
    "career": [
     {
      "team": "Sandefjord",
@@ -9626,14 +9586,14 @@
    "total": 4,
    "totalMatches": 12,
    "pens": null,
-   "league": "Allsvenskan",
+   "league": "Eliteserien",
    "season": "2026",
-   "matches": 9,
-   "goals": 4,
+   "matches": 1,
+   "goals": 0,
    "xg": null,
    "birth": "1998-07-15",
    "pos": "Striker",
-   "contract": null,
+   "contract": "2027-12-31T00:00:00.000Z",
    "career": [
     {
      "team": "Tromsø",
@@ -10005,7 +9965,7 @@
    "xg": null,
    "birth": "2001-09-30",
    "pos": "Central Midfielder",
-   "contract": "2027-12-31T00:00:00.000Z",
+   "contract": null,
    "career": [
     {
      "team": "Hamarkameratene",
@@ -10110,11 +10070,11 @@
   },
   "1414866": {
    "total": 1,
-   "totalMatches": 3,
+   "totalMatches": 4,
    "pens": null,
    "league": "Championship",
    "season": "2026/2027",
-   "matches": 3,
+   "matches": 4,
    "goals": 1,
    "xg": "0.29",
    "birth": "2006-10-11",
@@ -10125,7 +10085,7 @@
      "team": "Queens Park Rangers",
      "from": 2025,
      "to": null,
-     "apps": 4,
+     "apps": 5,
      "goals": 1
     },
     {
@@ -10331,7 +10291,7 @@
     {
      "team": "Górnik Zabrze",
      "from": 2026,
-     "to": null,
+     "to": 2026,
      "apps": 9,
      "goals": 0
     },
@@ -11381,7 +11341,7 @@
      "team": "Estrela da Amadora",
      "from": 2026,
      "to": null,
-     "apps": 25,
+     "apps": 26,
      "goals": 1
     },
     {
@@ -11534,7 +11494,7 @@
    "pens": null,
    "league": "Saudi Pro League",
    "season": "2026/2027",
-   "matches": 9,
+   "matches": 10,
    "goals": 2,
    "xg": null,
    "birth": "1997-06-20",
@@ -13001,13 +12961,13 @@
   },
   "1351566": {
    "total": 1,
-   "totalMatches": 25,
+   "totalMatches": 26,
    "pens": null,
    "league": "Championship",
    "season": "2026/2027",
-   "matches": 24,
+   "matches": 25,
    "goals": 1,
-   "xg": "1.93",
+   "xg": "2.32",
    "birth": "2002-04-19",
    "pos": "Central Midfielder",
    "contract": "2029-06-30T00:00:00.000Z",
@@ -13016,7 +12976,7 @@
      "team": "Swansea City",
      "from": 2025,
      "to": null,
-     "apps": 68,
+     "apps": 69,
      "goals": 1
     },
     {
@@ -13055,7 +13015,307 @@
      "goals": null
     }
    ]
+  },
+  "1035047": {
+   "total": 0,
+   "totalMatches": 1,
+   "pens": null,
+   "league": "Allsvenskan",
+   "season": "2026",
+   "matches": 29,
+   "goals": 1,
+   "xg": "0.62",
+   "birth": "2001-11-15",
+   "pos": "Right Back",
+   "contract": "2027-12-31T00:00:00.000Z",
+   "career": [
+    {
+     "team": "Halmstads BK",
+     "from": 2025,
+     "to": null,
+     "apps": 52,
+     "goals": 1
+    },
+    {
+     "team": "Elfsborg",
+     "from": 2025,
+     "to": 2025,
+     "apps": null,
+     "goals": null
+    },
+    {
+     "team": "Halmstads BK",
+     "from": 2024,
+     "to": 2024,
+     "apps": 18,
+     "goals": 0
+    },
+    {
+     "team": "Elfsborg",
+     "from": 2023,
+     "to": 2024,
+     "apps": 13,
+     "goals": 0
+    },
+    {
+     "team": "Varbergs BoIS FC",
+     "from": 2019,
+     "to": 2023,
+     "apps": 41,
+     "goals": 0
+    }
+   ]
+  },
+  "1352492": {
+   "total": 0,
+   "totalMatches": 1,
+   "pens": null,
+   "league": "Allsvenskan",
+   "season": "2026",
+   "matches": 24,
+   "goals": 1,
+   "xg": "1.26",
+   "birth": "2002-01-22",
+   "pos": "Central Midfielder",
+   "contract": null,
+   "career": [
+    {
+     "team": "Sparta Rotterdam",
+     "from": 2027,
+     "to": null,
+     "apps": null,
+     "goals": null
+    },
+    {
+     "team": "AIK",
+     "from": 2023,
+     "to": 2026,
+     "apps": 66,
+     "goals": 3
+    },
+    {
+     "team": "Vasalunds IF",
+     "from": 2022,
+     "to": 2023,
+     "apps": 27,
+     "goals": 3
+    }
+   ]
+  },
+  "1191937": {
+   "total": 20,
+   "totalMatches": 31,
+   "pens": null,
+   "league": "Superettan",
+   "season": "2026",
+   "matches": 30,
+   "goals": 18,
+   "xg": null,
+   "birth": "0001-01-01",
+   "pos": "Striker",
+   "contract": null,
+   "career": [
+    {
+     "team": "IK Oddevold",
+     "from": 2026,
+     "to": null,
+     "apps": 34,
+     "goals": 21
+    },
+    {
+     "team": "Falkenbergs FF",
+     "from": 2023,
+     "to": 2025,
+     "apps": 90,
+     "goals": 21
+    },
+    {
+     "team": "Häcken",
+     "from": 2022,
+     "to": 2023,
+     "apps": null,
+     "goals": null
+    },
+    {
+     "team": "Qviding FIF",
+     "from": 2022,
+     "to": 2022,
+     "apps": 28,
+     "goals": 12
+    },
+    {
+     "team": "Häcken",
+     "from": 2022,
+     "to": 2022,
+     "apps": null,
+     "goals": null
+    },
+    {
+     "team": "AFC Eskilstuna",
+     "from": 2021,
+     "to": 2021,
+     "apps": 2,
+     "goals": 0
+    }
+   ]
+  },
+  "1136003": {
+   "total": 1,
+   "totalMatches": 4,
+   "pens": null,
+   "league": "Allsvenskan",
+   "season": "2026",
+   "matches": 30,
+   "goals": 18,
+   "xg": "17.32",
+   "birth": "2002-07-16",
+   "pos": "Striker",
+   "contract": null,
+   "career": [
+    {
+     "team": "Frosinone",
+     "from": 2026,
+     "to": null,
+     "apps": null,
+     "goals": null
+    },
+    {
+     "team": "Hammarby",
+     "from": 2025,
+     "to": 2026,
+     "apps": 76,
+     "goals": 35
+    },
+    {
+     "team": "FC Groningen",
+     "from": 2025,
+     "to": 2025,
+     "apps": null,
+     "goals": null
+    },
+    {
+     "team": "IFK Göteborg",
+     "from": 2024,
+     "to": 2024,
+     "apps": 22,
+     "goals": 7
+    },
+    {
+     "team": "FC Groningen",
+     "from": 2021,
+     "to": 2024,
+     "apps": 46,
+     "goals": 1
+    },
+    {
+     "team": "FC Groningen",
+     "from": 2021,
+     "to": 2021,
+     "apps": 14,
+     "goals": 2
+    }
+   ]
+  },
+  "1034996": {
+   "total": 0,
+   "totalMatches": 1,
+   "pens": null,
+   "league": "Super League",
+   "season": "2026/2027",
+   "matches": 1,
+   "goals": 0,
+   "xg": null,
+   "birth": "1997-05-03",
+   "pos": "Center Back",
+   "contract": null,
+   "career": [
+    {
+     "team": "Luzern",
+     "from": 2027,
+     "to": null,
+     "apps": null,
+     "goals": null
+    },
+    {
+     "team": "Kalmar FF",
+     "from": 2026,
+     "to": 2026,
+     "apps": 11,
+     "goals": 0
+    },
+    {
+     "team": "Luzern",
+     "from": 2024,
+     "to": 2026,
+     "apps": 12,
+     "goals": 0
+    },
+    {
+     "team": "Luzern",
+     "from": 2024,
+     "to": 2024,
+     "apps": 19,
+     "goals": 0
+    },
+    {
+     "team": "Brommapojkarna",
+     "from": 2023,
+     "to": 2024,
+     "apps": 9,
+     "goals": 0
+    },
+    {
+     "team": "Djurgården",
+     "from": 2021,
+     "to": 2023,
+     "apps": 82,
+     "goals": 3
+    }
+   ]
+  },
+  "974493": {
+   "total": 0,
+   "totalMatches": 8,
+   "pens": null,
+   "league": "Cyprus League",
+   "season": "2025/2026",
+   "matches": 23,
+   "goals": 2,
+   "xg": "2.36",
+   "birth": "2000-08-05",
+   "pos": "Left Winger",
+   "contract": null,
+   "career": [
+    {
+     "team": "Apollon Limassol",
+     "from": 2027,
+     "to": null,
+     "apps": null,
+     "goals": null
+    },
+    {
+     "team": "Mjällby",
+     "from": 2026,
+     "to": 2026,
+     "apps": 22,
+     "goals": 2
+    },
+    {
+     "team": "Apollon Limassol",
+     "from": 2025,
+     "to": 2026,
+     "apps": 41,
+     "goals": 4
+    },
+    {
+     "team": "Häcken",
+     "from": 2018,
+     "to": 2025,
+     "apps": 89,
+     "goals": 22
+    }
+   ]
   }
  },
- "updated": "2027-01-01T05:32+00:00"
+ "updated": "2027-01-02T05:20+00:00"
 }
